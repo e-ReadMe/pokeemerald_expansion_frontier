@@ -128,6 +128,7 @@ const struct FacilityClass gTowerFemaleFacilityClasses[FACILITY_CLASSES_FEMALE] 
     {FACILITY_CLASS_PKMN_BREEDER_F, OBJ_EVENT_GFX_WOMAN_2},
     {FACILITY_CLASS_PKMN_RANGER_F, OBJ_EVENT_GFX_PICNICKER},
     {FACILITY_CLASS_LASS, OBJ_EVENT_GFX_LASS},
+    //{FACILITY_CLASS_LEADER_ROXANNE, OBJ_EVENT_GFX_ROXANNE},
 };
 
 // Excludes the unused RS_FACILITY_CLASS_BOARDER_1 and _2
@@ -602,8 +603,31 @@ struct
     {FACILITY_CLASS_SWIMMER_F,             sPartnerTextsSwimmerF},
     {FACILITY_CLASS_SWIMMING_TRIATHLETE_M, sPartnerTextsSwimmingTriathleteM},
     {FACILITY_CLASS_SWIMMING_TRIATHLETE_F, sPartnerTextsSwimmingTriathleteF},
-    {FACILITY_CLASS_SWIMMER_M,             sPartnerTextsSwimmerM}
-};
+    {FACILITY_CLASS_SWIMMER_M,             sPartnerTextsSwimmerM},
+    {FACILITY_CLASS_LEADER_ROXANNE,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_BRAWLY,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_WATTSON,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_FLANNERY,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_NORMAN,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_WINONA,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_TATE_AND_LIZA,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_JUAN,        sPartnerTextsLass},
+    {FACILITY_CLASS_ELITE_FOUR_SIDNEY,        sPartnerTextsLass},
+    {FACILITY_CLASS_ELITE_FOUR_PHOEBE,        sPartnerTextsLass},
+    {FACILITY_CLASS_ELITE_FOUR_GLACIA,        sPartnerTextsLass},
+    {FACILITY_CLASS_ELITE_FOUR_DRAKE,        sPartnerTextsLass},
+    {FACILITY_CLASS_CHAMPION_WALLACE,        sPartnerTextsLass},
+    {FACILITY_CLASS_CHAMPION_STEVEN,        sPartnerTextsLass},
+    {FACILITY_CLASS_WALLY,        sPartnerTextsLass},
+    {FACILITY_CLASS_MAY,        sPartnerTextsLass},
+    {FACILITY_CLASS_BRENDAN,        sPartnerTextsLass},
+    {FACILITY_CLASS_MAGMA_LEADER_MAXIE,        sPartnerTextsLass},
+    {FACILITY_CLASS_MAGMA_ADMIN_M,        sPartnerTextsLass},
+    {FACILITY_CLASS_MAGMA_ADMIN_F,        sPartnerTextsLass},
+    {FACILITY_CLASS_AQUA_LEADER_ARCHIE,        sPartnerTextsLass},
+    {FACILITY_CLASS_AQUA_ADMIN_M,        sPartnerTextsLass},
+    {FACILITY_CLASS_AQUA_ADMIN_F,        sPartnerTextsLass}
+};//MAKE SURE THE LAST ONE DOESNT HAVE A COMMA
 
 static const u8 *const *const sPartnerApprenticeTextTables[NUM_APPRENTICES] =
 {
