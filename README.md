@@ -30,6 +30,8 @@ i've defined the music that plays during battle. mostly placeholder i haven't pu
 ```include/config/general.h```
 general configuration settings
 
+``src/data/easy_chat```
+the easy chat folder that contains all your words for lookup
 
 # About `pokeemerald-expansion`
 
