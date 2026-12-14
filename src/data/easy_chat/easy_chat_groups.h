@@ -178,4 +178,11 @@ const struct EasyChatGroup gEasyChatGroups[EC_NUM_GROUPS] = {
         .numWords = ARRAY_COUNT(gEasyChatGroup_Pokemon2),
         .numEnabledWords = ARRAY_COUNT(gEasyChatGroup_Pokemon2),
     },
+    [EC_GROUP_CUSTOM] =
+    {
+        .name = COMPOUND_STRING("CUSTOM"),
+        .wordData = {.valueList = gEasyChatGroup_Custom},
+        .numWords = ARRAY_COUNT(gEasyChatGroup_Custom),
+        .numEnabledWords = ARRAY_COUNT(gEasyChatGroup_Custom),
+    },
 };
