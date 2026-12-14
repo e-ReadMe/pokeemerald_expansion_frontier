@@ -22,7 +22,6 @@
 #include "easy_chat_group_move_2.h"
 #include "easy_chat_group_trendy_saying.h"
 #include "easy_chat_group_pokemon2.h"
-#include "easy_chat_group_custom.h"
 
 const struct EasyChatGroup gEasyChatGroups[EC_NUM_GROUPS] = {
     [EC_GROUP_POKEMON] =
@@ -178,12 +177,5 @@ const struct EasyChatGroup gEasyChatGroups[EC_NUM_GROUPS] = {
         .wordData = {.valueList = gEasyChatGroup_Pokemon2},
         .numWords = ARRAY_COUNT(gEasyChatGroup_Pokemon2),
         .numEnabledWords = ARRAY_COUNT(gEasyChatGroup_Pokemon2),
-    },
-    [EC_GROUP_CUSTOM] =
-    {
-        .name = COMPOUND_STRING("CUSTOM"),
-        .wordData = {.valueList = gEasyChatGroup_Custom},
-        .numWords = ARRAY_COUNT(gEasyChatGroup_Custom),
-        .numEnabledWords = ARRAY_COUNT(gEasyChatGroup_Custom),
     },
 };
