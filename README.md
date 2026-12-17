@@ -1,38 +1,3 @@
-# important files list
-
-```include/constants/battle_frontier_mons.h```
-a list of every pokemon that appears in the frontier. 
-
-```include/constants/battle_frontier_trainers.h```
-a list of every trainer that appears in the frontier.
-
-```include/constants/trainers.h```
-a list of the CLASSES of trainers that appear in the frontier. 
-
-```src/battle_factory.c```
-you can list what pokemon appear as options in the battle factory. obviously i dont want roxanne's pokemon being available, so they aren't included in this list
-
-```src/data/battle_frontier/battle_frontier_trainers.h```
-where you define what trainers say when you encounter them during a run in a facility. uses the easy chat system. at the moment its some bug catcher placeholder text. 
-
-```src/battle_tower.c```
-i've defined what trainers say when talked to during a battle tower challenge, as a tag battle partner (i think). at the moment it's just using the lass text
-
-```src/data/battle_frontier/battle_frontier_mons.h```
-where the actual mons are inputed. their movesets, stats, etc. 
-
-```src/data/battle_frontier/battle_frontier_trainer_mons.h```
-where you can list what pokemon are available for each trainer to use. 
-
-```src/trainer_tower.c```
-i've defined the music that plays during battle. mostly placeholder i haven't put much thought into
-
-```include/config/general.h```
-general configuration settings
-
-``src/data/easy_chat```
-the easy chat folder that contains all your words for lookup
-
 # About `pokeemerald-expansion`
 
 ![Gif that shows debugging functionality that is unique to pokeemerald-expansion such as rerolling Trainer ID, Cheat Start, PC from Debug Menu, Debug PC Fill, Pokémon Sprite Visualizer, Debug Warp to Map, and Battle Debug Menu](https://github.com/user-attachments/assets/cf9dfbee-4c6b-4bca-8e0a-07f116ef891c) ![Gif that shows overworld functionality that is unique to pokeemerald-expansion such as indoor running, BW2 style map popups, overworld followers, DNA Splicers, Gen 1 style fishing, OW Item descriptions, Quick Run from Battle, Use Last Ball, Wild Double Battles, and Catch from EXP](https://github.com/user-attachments/assets/383af243-0904-4d41-bced-721492fbc48e) ![Gif that shows off a number of modern Pokémon battle mechanics happening in the pokeemerald-expansion engine: 2 vs 1 battles, modern Pokémon, items, moves, abilities, fully customizable opponents and partners, Trainer Slides, and generational gimmicks](https://github.com/user-attachments/assets/50c576bc-415e-4d66-a38f-ad712f3316be)
