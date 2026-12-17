@@ -37,7 +37,8 @@ BattleFrontier_Lounge7_EventScript_ChooseLeftTutorMove::
 	case 7, BattleFrontier_Lounge7_EventScript_Counter
 	case 8, BattleFrontier_Lounge7_EventScript_ThunderWave
 	case 9, BattleFrontier_Lounge7_EventScript_SwordsDance
-	case 10, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 10, BattleFrontier_Lounge7_EventScript_Refresh
+	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
@@ -60,7 +61,8 @@ BattleFrontier_Lounge7_EventScript_ChooseNewLeftTutorMove::
 	case 7, BattleFrontier_Lounge7_EventScript_Counter
 	case 8, BattleFrontier_Lounge7_EventScript_ThunderWave
 	case 9, BattleFrontier_Lounge7_EventScript_SwordsDance
-	case 10, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 10, BattleFrontier_Lounge7_EventScript_Refresh
+	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
@@ -124,6 +126,12 @@ BattleFrontier_Lounge7_EventScript_SwordsDance::
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_Refresh::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_REFRESH
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_RightMoveTutor::
 	lock
 	faceplayer
@@ -159,6 +167,7 @@ BattleFrontier_Lounge7_EventScript_ChooseRightTutorMove::
 	case 7, BattleFrontier_Lounge7_EventScript_IcePunch
 	case 8, BattleFrontier_Lounge7_EventScript_ThunderPunch
 	case 9, BattleFrontier_Lounge7_EventScript_FirePunch
+	case 10, BattleFrontier_Lounge7_EventScript_BatonPass
 	case 10, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
@@ -182,7 +191,8 @@ BattleFrontier_Lounge7_EventScript_ChooseNewRightTutorMove::
 	case 7, BattleFrontier_Lounge7_EventScript_IcePunch
 	case 8, BattleFrontier_Lounge7_EventScript_ThunderPunch
 	case 9, BattleFrontier_Lounge7_EventScript_FirePunch
-	case 10, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 10, BattleFrontier_Lounge7_EventScript_BatonPass
+	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
@@ -241,8 +251,14 @@ BattleFrontier_Lounge7_EventScript_ThunderPunch::
 	end
 
 BattleFrontier_Lounge7_EventScript_FirePunch::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_FIRE_PUNCH
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_BatonPass::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_BATON_PASS
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
@@ -442,6 +458,11 @@ BattleFrontier_Lounge7_Text_SwordsDanceDesc::
 	.string "that sharply\n"
 	.string "raises ATTACK.$"
 
+BattleFrontier_Lounge7_Text_RefreshDesc::
+	.string "Heals all\n"
+	.string "status issues\n"
+	.string "of the user.$"
+
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
 	.string "Curls up to con-\n"
 	.string "ceal weak spots\n"
@@ -491,3 +512,8 @@ BattleFrontier_Lounge7_Text_FirePunchDesc::
 	.string "A fiery punch\n"
 	.string "that may burn\n"
 	.string "the foe.$"
+
+BattleFrontier_Lounge7_Text_BatonPassDesc::
+	.string "Switches out\n"
+	.string "and passes\n"
+	.string "stat changes.$"
