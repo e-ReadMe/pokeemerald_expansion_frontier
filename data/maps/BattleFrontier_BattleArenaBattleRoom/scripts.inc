@@ -123,6 +123,7 @@ BattleFrontier_BattleArenaBattleRoom_EventScript_DefeatedOpponent::
 	playfanfare MUS_HEAL
 	waitfanfare
 	special HealPlayerParty
+	frontier_givepoints
 BattleFrontier_BattleArenaBattleRoom_EventScript_AskReadyForOpponent::
 	frontier_getbrainstatus
 	copyvar VAR_TEMP_F, VAR_RESULT

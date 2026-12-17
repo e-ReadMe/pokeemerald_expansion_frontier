@@ -135,6 +135,7 @@ BattleFrontier_BattleTowerMultiBattleRoom_EventScript_RestoreParty::
 	playfanfare MUS_HEAL
 	waitfanfare
 	special HealPlayerParty
+	frontier_givepoints
 BattleFrontier_BattleTowerMultiBattleRoom_EventScript_AskReadyForOpponents::
 	frontier_get FRONTIER_DATA_BATTLE_NUM
 	call BattleFrontier_BattleTowerMultiBattleRoom_EventScript_ReadyForNextOpponentSet
