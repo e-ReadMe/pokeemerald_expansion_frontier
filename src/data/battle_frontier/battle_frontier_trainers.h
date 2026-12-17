@@ -1,5 +1,6 @@
 const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COUNT] =
 {
+<<<<<<< Updated upstream
     
     [FRONTIER_TRAINER_ROXANNE] = {
         .facilityClass = FACILITY_CLASS_LEADER_ROXANNE,
@@ -186,6 +187,9 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .monSet = (const u16[]){FRONTIER_MONS_SHELLY}
     },
 /*     [FRONTIER_TRAINER_BRADY] = {
+=======
+    [FRONTIER_TRAINER_BRADY] = {
+>>>>>>> Stashed changes
         .facilityClass = FACILITY_CLASS_YOUNGSTER,
         .trainerName = _("BRADY"),
         .speechBefore = {EC_WORD_I_AM, EC_WORD_NEVER, EC_WORD_GOING, EC_WORD_TO, EC_WORD_LOSE, EC_WORD_EXCL},
@@ -368,7 +372,7 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechWin = {EC_WORD_YUP, EC_WORD_I_AM, EC_WORD_CUTE, EC_WORD_AND, EC_WORD_AWFULLY, EC_WORD_STRONG},
         .speechLose = {EC_WORD_I_AM, EC_WORD_WEAK, EC_WORD_ELLIPSIS, EC_WORD_BUT, EC_WORD_I_AM, EC_WORD_CUTE},
         .monSet = (const u16[]){FRONTIER_MONS_CAMPER_PICNICKER_1}
-    }, */
+    },
     [FRONTIER_TRAINER_LAUREN] = {
         .facilityClass = FACILITY_CLASS_PICNICKER,
         .trainerName = _("LAUREN"),
