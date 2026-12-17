@@ -1,3 +1,37 @@
+# about this mod
+this mod is an upgrade to the battle frontier. When i go, I actually want to battle the toughest trainers in the world. Not a bunch of middle stagers. By adding gym leaders and similar characters to the frontier, it immediately becomes much more engaging. 
+
+This mod turns the battle frontier from a side mode into the whole game. Because this isn't compatible with other saves, the game teleports you to the frontier immediately at the start of the game, and from that point your stuck on the island. No matter - everything you need to raise pokemon is avilable on the island, for a price - battle points! 
+
+- buy new pokemon - price depends on their smogon tier
+- buy tms and hms, and tutor moves
+- access the daycare and breed (the breeding timers have all been massively reduced)
+- buy rare candies and other useful items
+- ghost and dark have their physical / special status swapped. so dark is physical, ghost is special. otherwise the gen 3 physical/special system is in place. 
+- stock up has its def and sp def boosting effect. Because otherwise why does mawile even learn baton pass?
+- battle points are given out every battle, not after a streak. 1 point per win. 
+- shady characters can restore your lost streak - for a price!
+
+
+## battle dome (currently bugged)
+- betting! place your bets on who will win each match. if a trainer with lower odds takes the win, you get more battle points!
+
+## battle tower (currently working)
+- pretty unchanged
+- modes where you can use lower tier pokemon for bonus rewards?
+- need to change legality in general. deoxys shouldn't be banned etc
+
+## battle pike
+- wild pokemon are catchable!
+- expanded. more luck options, spinners?
+
+## battle palace
+- complete overhaul
+- pokemon need to favour their type, and being aginst a bad 
+
+
+
+
 # About `pokeemerald-expansion`
 
 ![Gif that shows debugging functionality that is unique to pokeemerald-expansion such as rerolling Trainer ID, Cheat Start, PC from Debug Menu, Debug PC Fill, Pokémon Sprite Visualizer, Debug Warp to Map, and Battle Debug Menu](https://github.com/user-attachments/assets/cf9dfbee-4c6b-4bca-8e0a-07f116ef891c) ![Gif that shows overworld functionality that is unique to pokeemerald-expansion such as indoor running, BW2 style map popups, overworld followers, DNA Splicers, Gen 1 style fishing, OW Item descriptions, Quick Run from Battle, Use Last Ball, Wild Double Battles, and Catch from EXP](https://github.com/user-attachments/assets/383af243-0904-4d41-bced-721492fbc48e) ![Gif that shows off a number of modern Pokémon battle mechanics happening in the pokeemerald-expansion engine: 2 vs 1 battles, modern Pokémon, items, moves, abilities, fully customizable opponents and partners, Trainer Slides, and generational gimmicks](https://github.com/user-attachments/assets/50c576bc-415e-4d66-a38f-ad712f3316be)
