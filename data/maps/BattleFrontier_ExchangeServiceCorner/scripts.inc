@@ -217,7 +217,8 @@ BattleFrontier_ExchangeServiceCorner_EventScript_ChooseVitamin::
 	case 4, BattleFrontier_ExchangeServiceCorner_EventScript_Carbos
 	case 5, BattleFrontier_ExchangeServiceCorner_EventScript_HPUp
 	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_PPUp
-	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_TM_Flamethrower
+	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	end
 
@@ -254,6 +255,10 @@ BattleFrontier_ExchangeServiceCorner_EventScript_HPUp::
 
 BattleFrontier_ExchangeServiceCorner_EventScript_PPUp::
 	setitemandprice ITEM_PP_UP, 1
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseVitamin
+
+BattleFrontier_ExchangeServiceCorner_EventScript_TM_Flamethrower::
+	setitemandprice ITEM_TM_FLAMETHROWER, 1
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseVitamin
 
 
@@ -489,6 +494,9 @@ BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
 
 BattleFrontier_ExchangeServiceCorner_Text_PPUpDesc::
 	.string "Raises the PP of one move.$"
+
+BattleFrontier_ExchangeServiceCorner_Text_TM_FlamethrowerDesc::
+	.string "A TM that teaches Flamethrower$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
 	.string "A hold item that gradually restores\n"

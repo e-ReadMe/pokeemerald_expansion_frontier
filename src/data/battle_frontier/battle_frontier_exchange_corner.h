@@ -32,6 +32,7 @@ static const enum Item sFrontierExchangeCorner_Vitamins[] =
     ITEM_CARBOS,
     ITEM_HP_UP,
     ITEM_PP_UP,
+    ITEM_TM_FLAMETHROWER,
     ITEM_LIST_END
 };
 
@@ -83,6 +84,7 @@ static const u8 *const sFrontierExchangeCorner_VitaminsDescriptions[] =
     BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc,
     BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc,
     BattleFrontier_ExchangeServiceCorner_Text_PPUpDesc,
+    BattleFrontier_ExchangeServiceCorner_Text_TM_FlamethrowerDesc,
     gText_Exit
 };
 
