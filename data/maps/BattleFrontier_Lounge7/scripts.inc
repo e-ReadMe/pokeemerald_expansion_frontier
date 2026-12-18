@@ -27,18 +27,31 @@ BattleFrontier_Lounge7_EventScript_ChooseLeftTutorMove::
 	special ShowScrollableMultichoice
 	copyvar VAR_TEMP_FRONTIER_TUTOR_SELECTION, VAR_RESULT
 	switch VAR_RESULT
-	case 0, BattleFrontier_Lounge7_EventScript_Softboiled
-	case 1, BattleFrontier_Lounge7_EventScript_SeismicToss
-	case 2, BattleFrontier_Lounge7_EventScript_DreamEater
-	case 3, BattleFrontier_Lounge7_EventScript_MegaPunch
-	case 4, BattleFrontier_Lounge7_EventScript_MegaKick
-	case 5, BattleFrontier_Lounge7_EventScript_BodySlam
-	case 6, BattleFrontier_Lounge7_EventScript_RockSlide
-	case 7, BattleFrontier_Lounge7_EventScript_Counter
-	case 8, BattleFrontier_Lounge7_EventScript_ThunderWave
-	case 9, BattleFrontier_Lounge7_EventScript_SwordsDance
-	case 10, BattleFrontier_Lounge7_EventScript_Refresh
-	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 0, BattleFrontier_Lounge7_EventScript_FuryCutter
+	case 1, BattleFrontier_Lounge7_EventScript_Swift
+	case 2, BattleFrontier_Lounge7_EventScript_Rollout
+	case 3, BattleFrontier_Lounge7_EventScript_SilverWind
+	case 4, BattleFrontier_Lounge7_EventScript_Snore
+	case 5, BattleFrontier_Lounge7_EventScript_SleepTalk
+	case 6, BattleFrontier_Lounge7_EventScript_DreamEater
+	case 7, BattleFrontier_Lounge7_EventScript_SeismicToss
+	case 8, BattleFrontier_Lounge7_EventScript_BodySlam
+	case 9, BattleFrontier_Lounge7_EventScript_IcePunch
+	case 10, BattleFrontier_Lounge7_EventScript_ThunderPunch
+	case 11, BattleFrontier_Lounge7_EventScript_FirePunch
+	case 12, BattleFrontier_Lounge7_EventScript_DynamicPunch
+	case 13, BattleFrontier_Lounge7_EventScript_MegaPunch
+	case 14, BattleFrontier_Lounge7_EventScript_MegaKick
+	case 15, BattleFrontier_Lounge7_EventScript_RockSlide
+	case 16, BattleFrontier_Lounge7_EventScript_SkyAttack
+	case 17, BattleFrontier_Lounge7_EventScript_Extrasensory
+	case 18, BattleFrontier_Lounge7_EventScript_DoubleEdge
+	case 19, BattleFrontier_Lounge7_EventScript_SelfDestruct
+	case 20, BattleFrontier_Lounge7_EventScript_FrenzyPlant
+	case 21, BattleFrontier_Lounge7_EventScript_HydroCannon
+	case 22, BattleFrontier_Lounge7_EventScript_BlastBurn
+	case 23, BattleFrontier_Lounge7_EventScript_VoltTackle
+	case 24, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
@@ -51,77 +64,162 @@ BattleFrontier_Lounge7_EventScript_ChooseNewLeftTutorMove::
 	special ShowScrollableMultichoice
 	copyvar VAR_TEMP_FRONTIER_TUTOR_SELECTION, VAR_RESULT
 	switch VAR_RESULT
-	case 0, BattleFrontier_Lounge7_EventScript_Softboiled
-	case 1, BattleFrontier_Lounge7_EventScript_SeismicToss
-	case 2, BattleFrontier_Lounge7_EventScript_DreamEater
-	case 3, BattleFrontier_Lounge7_EventScript_MegaPunch
-	case 4, BattleFrontier_Lounge7_EventScript_MegaKick
-	case 5, BattleFrontier_Lounge7_EventScript_BodySlam
-	case 6, BattleFrontier_Lounge7_EventScript_RockSlide
-	case 7, BattleFrontier_Lounge7_EventScript_Counter
-	case 8, BattleFrontier_Lounge7_EventScript_ThunderWave
-	case 9, BattleFrontier_Lounge7_EventScript_SwordsDance
-	case 10, BattleFrontier_Lounge7_EventScript_Refresh
-	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 0, BattleFrontier_Lounge7_EventScript_FuryCutter
+	case 1, BattleFrontier_Lounge7_EventScript_Swift
+	case 2, BattleFrontier_Lounge7_EventScript_Rollout
+	case 3, BattleFrontier_Lounge7_EventScript_SilverWind
+	case 4, BattleFrontier_Lounge7_EventScript_Snore
+	case 5, BattleFrontier_Lounge7_EventScript_SleepTalk
+	case 6, BattleFrontier_Lounge7_EventScript_DreamEater
+	case 7, BattleFrontier_Lounge7_EventScript_SeismicToss
+	case 8, BattleFrontier_Lounge7_EventScript_BodySlam
+	case 9, BattleFrontier_Lounge7_EventScript_IcePunch
+	case 10, BattleFrontier_Lounge7_EventScript_ThunderPunch
+	case 11, BattleFrontier_Lounge7_EventScript_FirePunch
+	case 12, BattleFrontier_Lounge7_EventScript_DynamicPunch
+	case 13, BattleFrontier_Lounge7_EventScript_MegaPunch
+	case 14, BattleFrontier_Lounge7_EventScript_MegaKick
+	case 15, BattleFrontier_Lounge7_EventScript_RockSlide
+	case 16, BattleFrontier_Lounge7_EventScript_SkyAttack
+	case 17, BattleFrontier_Lounge7_EventScript_Extrasensory
+	case 18, BattleFrontier_Lounge7_EventScript_DoubleEdge
+	case 19, BattleFrontier_Lounge7_EventScript_SelfDestruct
+	case 20, BattleFrontier_Lounge7_EventScript_FrenzyPlant
+	case 21, BattleFrontier_Lounge7_EventScript_HydroCannon
+	case 22, BattleFrontier_Lounge7_EventScript_BlastBurn
+	case 23, BattleFrontier_Lounge7_EventScript_VoltTackle
+	case 24, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
 BattleFrontier_Lounge7_EventScript_Softboiled::
-	setvar VAR_0x8008, 16
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_SOFT_BOILED
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_SeismicToss::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_SEISMIC_TOSS
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_SelfDestruct::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SELF_DESTRUCT
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_DreamEater::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_DREAM_EATER
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_SilverWind::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SILVER_WIND
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Explosion::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_EXPLOSION
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_FrenzyPlant::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_FRENZY_PLANT
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_HydroCannon::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_HYDRO_CANNON
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_BlastBurn::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_BLAST_BURN
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_VoltTackle:
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_VOLT_TACKLE
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Snore::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SNORE
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_SleepTalk::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SLEEP_TALK
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Rollout::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_ROLLOUT
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_FuryCutter::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_FURY_CUTTER
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_MegaPunch::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_MEGA_PUNCH
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_MegaKick::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_MEGA_KICK
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_BodySlam::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_BODY_SLAM
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_Extrasensory::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_EXTRASENSORY
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_RockSlide::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_ROCK_SLIDE
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_Counter::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_COUNTER
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_ThunderWave::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_THUNDER_WAVE
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_SwordsDance::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_SWORDS_DANCE
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
@@ -129,6 +227,18 @@ BattleFrontier_Lounge7_EventScript_SwordsDance::
 BattleFrontier_Lounge7_EventScript_Refresh::
 	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_REFRESH
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Nightmare::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_NIGHTMARE
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Charm::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_CHARM
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
@@ -157,18 +267,31 @@ BattleFrontier_Lounge7_EventScript_ChooseRightTutorMove::
 	special ShowScrollableMultichoice
 	copyvar VAR_TEMP_FRONTIER_TUTOR_SELECTION, VAR_RESULT
 	switch VAR_RESULT
-	case 0, BattleFrontier_Lounge7_EventScript_DefenseCurl
-	case 1, BattleFrontier_Lounge7_EventScript_Snore
-	case 2, BattleFrontier_Lounge7_EventScript_MudSlap
-	case 3, BattleFrontier_Lounge7_EventScript_Swift
-	case 4, BattleFrontier_Lounge7_EventScript_IcyWind
-	case 5, BattleFrontier_Lounge7_EventScript_Endure
+	case 0, BattleFrontier_Lounge7_EventScript_MudSlap
+	case 1, BattleFrontier_Lounge7_EventScript_IcyWind
+	case 2, BattleFrontier_Lounge7_EventScript_DefenseCurl
+	case 3, BattleFrontier_Lounge7_EventScript_SwordsDance
+	case 4, BattleFrontier_Lounge7_EventScript_Charm
+	case 5, BattleFrontier_Lounge7_EventScript_BatonPass
 	case 6, BattleFrontier_Lounge7_EventScript_PsychUp
-	case 7, BattleFrontier_Lounge7_EventScript_IcePunch
-	case 8, BattleFrontier_Lounge7_EventScript_ThunderPunch
-	case 9, BattleFrontier_Lounge7_EventScript_FirePunch
-	case 10, BattleFrontier_Lounge7_EventScript_BatonPass
-	case 10, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 7, BattleFrontier_Lounge7_EventScript_Nightmare
+	case 8, BattleFrontier_Lounge7_EventScript_Counter
+	case 9, BattleFrontier_Lounge7_EventScript_Softboiled
+	case 10, BattleFrontier_Lounge7_EventScript_MorningSun
+	case 11, BattleFrontier_Lounge7_EventScript_Refresh
+	case 12, BattleFrontier_Lounge7_EventScript_HealBell
+	case 13, BattleFrontier_Lounge7_EventScript_Substitute
+	case 14, BattleFrontier_Lounge7_EventScript_Mimic
+	case 15, BattleFrontier_Lounge7_EventScript_Endure
+	case 16, BattleFrontier_Lounge7_EventScript_FollowMe
+	case 17, BattleFrontier_Lounge7_EventScript_HelpingHand
+	case 18, BattleFrontier_Lounge7_EventScript_Swagger
+	case 19, BattleFrontier_Lounge7_EventScript_ThunderWave
+	case 20, BattleFrontier_Lounge7_EventScript_Hypnosis
+	case 21, BattleFrontier_Lounge7_EventScript_Sing
+	case 22, BattleFrontier_Lounge7_EventScript_SweetKiss
+	case 23, BattleFrontier_Lounge7_EventScript_Metronome
+	case 24, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
@@ -181,71 +304,162 @@ BattleFrontier_Lounge7_EventScript_ChooseNewRightTutorMove::
 	special ShowScrollableMultichoice
 	copyvar VAR_TEMP_FRONTIER_TUTOR_SELECTION, VAR_RESULT
 	switch VAR_RESULT
-	case 0, BattleFrontier_Lounge7_EventScript_DefenseCurl
-	case 1, BattleFrontier_Lounge7_EventScript_Snore
-	case 2, BattleFrontier_Lounge7_EventScript_MudSlap
-	case 3, BattleFrontier_Lounge7_EventScript_Swift
-	case 4, BattleFrontier_Lounge7_EventScript_IcyWind
-	case 5, BattleFrontier_Lounge7_EventScript_Endure
+	case 0, BattleFrontier_Lounge7_EventScript_MudSlap
+	case 1, BattleFrontier_Lounge7_EventScript_IcyWind
+	case 2, BattleFrontier_Lounge7_EventScript_DefenseCurl
+	case 3, BattleFrontier_Lounge7_EventScript_SwordsDance
+	case 4, BattleFrontier_Lounge7_EventScript_Charm
+	case 5, BattleFrontier_Lounge7_EventScript_BatonPass
 	case 6, BattleFrontier_Lounge7_EventScript_PsychUp
-	case 7, BattleFrontier_Lounge7_EventScript_IcePunch
-	case 8, BattleFrontier_Lounge7_EventScript_ThunderPunch
-	case 9, BattleFrontier_Lounge7_EventScript_FirePunch
-	case 10, BattleFrontier_Lounge7_EventScript_BatonPass
-	case 11, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
+	case 7, BattleFrontier_Lounge7_EventScript_Nightmare
+	case 8, BattleFrontier_Lounge7_EventScript_Counter
+	case 9, BattleFrontier_Lounge7_EventScript_Softboiled
+	case 10, BattleFrontier_Lounge7_EventScript_MorningSun
+	case 11, BattleFrontier_Lounge7_EventScript_Refresh
+	case 12, BattleFrontier_Lounge7_EventScript_HealBell
+	case 13, BattleFrontier_Lounge7_EventScript_Substitute
+	case 14, BattleFrontier_Lounge7_EventScript_Mimic
+	case 15, BattleFrontier_Lounge7_EventScript_Endure
+	case 16, BattleFrontier_Lounge7_EventScript_FollowMe
+	case 17, BattleFrontier_Lounge7_EventScript_HelpingHand
+	case 18, BattleFrontier_Lounge7_EventScript_Swagger
+	case 19, BattleFrontier_Lounge7_EventScript_ThunderWave
+	case 20, BattleFrontier_Lounge7_EventScript_Hypnosis
+	case 21, BattleFrontier_Lounge7_EventScript_Sing
+	case 22, BattleFrontier_Lounge7_EventScript_SweetKiss
+	case 23, BattleFrontier_Lounge7_EventScript_Metronome
+	case 24, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	case MULTI_B_PRESSED, BattleFrontier_Lounge7_EventScript_ExitTutorMoveSelect
 	end
 
 BattleFrontier_Lounge7_EventScript_DefenseCurl::
-	setvar VAR_0x8008, 16
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_DEFENSE_CURL
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
-BattleFrontier_Lounge7_EventScript_Snore::
-	setvar VAR_0x8008, 24
-	setvar VAR_0x8005, MOVE_SNORE
+BattleFrontier_Lounge7_EventScript_FollowMe::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_FOLLOW_ME
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_DoubleEdge::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_DOUBLE_EDGE
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Swagger::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SWAGGER
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Metronome::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_METRONOME
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_DynamicPunch::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_DYNAMIC_PUNCH
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_SweetKiss::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SWEET_KISS
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_SkyAttack::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SKY_ATTACK
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Hypnosis::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_HYPNOSIS
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Sing::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_SING
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_HelpingHand::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_HELPING_HAND
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_MorningSun::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_MORNING_SUN
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_MudSlap::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_MUD_SLAP
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_Swift::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_SWIFT
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_Mimic::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_MIMIC
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_IcyWind::
-	setvar VAR_0x8008, 24
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_ICY_WIND
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_Endure::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_ENDURE
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_PsychUp::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_PSYCH_UP
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
+BattleFrontier_Lounge7_EventScript_HealBell::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_HEAL_BELL
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
+BattleFrontier_Lounge7_EventScript_Substitute::
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8005, MOVE_HEAL_BELL
+	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
+	end
+
 BattleFrontier_Lounge7_EventScript_IcePunch::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_ICE_PUNCH
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
 
 BattleFrontier_Lounge7_EventScript_ThunderPunch::
-	setvar VAR_0x8008, 48
+	setvar VAR_0x8008, 1
 	setvar VAR_0x8005, MOVE_THUNDER_PUNCH
 	goto BattleFrontier_Lounge7_EventScript_ConfirmMoveSelection
 	end
@@ -408,6 +622,11 @@ BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
 	.string "but feel this…\p"
 	.string "Time is so cruel…$"
 
+BattleFrontier_Lounge7_Text_MorningSunDesc::
+	.string "Recovers up to\n"
+	.string "half the user's\n"
+	.string "maximum HP.$"
+
 BattleFrontier_Lounge7_Text_SoftboiledDesc::
 	.string "Recovers up to\n"
 	.string "half the user's\n"
@@ -418,6 +637,36 @@ BattleFrontier_Lounge7_Text_SeismicTossDesc::
 	.string "identical to the\n"
 	.string "user's level.$"
 
+BattleFrontier_Lounge7_Text_SelfDestructDesc::
+	.string "The user faints,\n"
+	.string "inflicting huge\n"
+	.string "damage.$"
+
+BattleFrontier_Lounge7_Text_ExplosionDesc::
+	.string "The user faints,\n"
+	.string "inflicting huge\n"
+	.string "damage.$"
+
+BattleFrontier_Lounge7_Text_DynamicPunchDesc::
+	.string "Inaccurate, but\n"
+	.string "certain to cause\n"
+	.string "confusion$"
+
+BattleFrontier_Lounge7_Text_SkyAttackDesc::
+	.string "Charges on\n"
+	.string "the first turn,\n"
+	.string "then attacks.$"
+
+BattleFrontier_Lounge7_Text_DoubleEdgeDesc::
+	.string "A reckless\n"
+	.string "attack that also\n"
+	.string "harms the user.$"
+
+BattleFrontier_Lounge7_Text_VoltTackleDesc::
+	.string "A reckless\n"
+	.string "attack that also\n"
+	.string "harms the user.$"
+
 BattleFrontier_Lounge7_Text_DreamEaterDesc::
 	.string "Recovers half the\n"
 	.string "damage inflicted\n"
@@ -427,6 +676,11 @@ BattleFrontier_Lounge7_Text_MegaPunchDesc::
 	.string "A strong punch\n"
 	.string "thrown with\n"
 	.string "incredible power.$"
+
+BattleFrontier_Lounge7_Text_MetronomeDesc::
+	.string "Randomly uses\n"
+	.string "any attack\n"
+	.string "in the game.$"
 
 BattleFrontier_Lounge7_Text_MegaKickDesc::
 	.string "An extremely\n"
@@ -458,10 +712,45 @@ BattleFrontier_Lounge7_Text_SwordsDanceDesc::
 	.string "that sharply\n"
 	.string "raises ATTACK.$"
 
+BattleFrontier_Lounge7_Text_CharmDesc::
+	.string "Sharply cuts\n"
+	.string "the foe's\n"
+	.string "ATTACK.$"
+
+BattleFrontier_Lounge7_Text_NightmareDesc::
+	.string "Damages a \n"
+	.string "sleeping foe\n"
+	.string "every turn.$"
+
+BattleFrontier_Lounge7_Text_SleepTalkDesc::
+	.string "While asleep,\n"
+	.string "uses a move\n"
+	.string "at random.$"
+
+BattleFrontier_Lounge7_Text_SwaggerDesc::
+	.string "Boosts the foe's\n"
+	.string "ATTACK while\n"
+	.string "confusing them.$"
+
+BattleFrontier_Lounge7_Text_SweetKissDesc::
+	.string "Causes the foe\n"
+	.string "to become\n"
+	.string "confused.$"
+
 BattleFrontier_Lounge7_Text_RefreshDesc::
 	.string "Heals all\n"
 	.string "status issues\n"
 	.string "of the user.$"
+
+BattleFrontier_Lounge7_Text_HealBellDesc::
+	.string "Heals all\n"
+	.string "status issues\n"
+	.string "of the team.$"
+
+BattleFrontier_Lounge7_Text_HelpingHandDesc::
+	.string "Raises the\n"
+	.string "power of the\n"
+	.string "partner's move.$"
 
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
 	.string "Curls up to con-\n"
@@ -472,6 +761,16 @@ BattleFrontier_Lounge7_Text_SnoreDesc::
 	.string "A loud attack\n"
 	.string "that can be used\n"
 	.string "only while asleep.$"
+
+BattleFrontier_Lounge7_Text_MimicDesc::
+	.string "Temporairly\n"
+	.string "learns the foe's\n"
+	.string "last attack.$"
+
+BattleFrontier_Lounge7_Text_SubstituteDesc::
+	.string "Sacrifices half\n"
+	.string "your HP to create\n"
+	.string "a decoy target.$"
 
 BattleFrontier_Lounge7_Text_MudSlapDesc::
 	.string "Hurls mud in the\n"
@@ -488,6 +787,11 @@ BattleFrontier_Lounge7_Text_IcyWindDesc::
 	.string "that lowers the\n"
 	.string "foe's SPEED.$"
 
+BattleFrontier_Lounge7_Text_ExtrasensoryDesc::
+	.string "A psychic attack\n"
+	.string "with a chance\n"
+	.string "to flinch.$"
+
 BattleFrontier_Lounge7_Text_EndureDesc::
 	.string "Endures any at-\n"
 	.string "tack for 1 turn,\n"
@@ -502,6 +806,51 @@ BattleFrontier_Lounge7_Text_IcePunchDesc::
 	.string "An icy punch\n"
 	.string "that may\n"
 	.string "freeze the foe.$"
+
+BattleFrontier_Lounge7_Text_FuryCutterDesc::
+	.string "Successive\n"
+	.string "attacks raise\n"
+	.string "in power.$"
+
+BattleFrontier_Lounge7_Text_FollowMeDesc::
+	.string "Draws all\n"
+	.string "attacks away\n"
+	.string "from allies.$"
+
+BattleFrontier_Lounge7_Text_FrenzyPlantDesc::
+	.string "Powerful,\n"
+	.string "but needs to\n"
+	.string "recharge.$"
+
+BattleFrontier_Lounge7_Text_HydroCannonDesc::
+	.string "Powerful,\n"
+	.string "but needs to\n"
+	.string "recharge.$"
+
+BattleFrontier_Lounge7_Text_BlastBurnDesc::
+	.string "Powerful,\n"
+	.string "but needs to\n"
+	.string "recharge.$"
+
+BattleFrontier_Lounge7_Text_RolloutDesc::
+	.string "Successive\n"
+	.string "attacks raise\n"
+	.string "in power.$"
+
+BattleFrontier_Lounge7_Text_SilverWindDesc::
+	.string "A small chance\n"
+	.string "to raise all\n"
+	.string "stats.$"
+
+BattleFrontier_Lounge7_Text_SingDesc::
+	.string "Puts the foe\n"
+	.string "to sleep. Low\n"
+	.string "accuracy.$"
+
+BattleFrontier_Lounge7_Text_HypnosisDesc::
+	.string "Puts the foe\n"
+	.string "to sleep. Low\n"
+	.string "accuracy.$"
 
 BattleFrontier_Lounge7_Text_ThunderPunchDesc::
 	.string "An electrified\n"
