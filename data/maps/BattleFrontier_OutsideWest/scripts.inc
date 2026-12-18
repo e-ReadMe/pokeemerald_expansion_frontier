@@ -515,3 +515,36 @@ BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
 	.string "Oh, challenges can wait. I feel driven\n"
 	.string "to find the delightful creature!$"
 
+//---------------------------------------------------------------------------
+
+
+BattleFrontier_OutsideWest_EventScript_BerryIntroWoman::
+	goto_if_set FLAG_MET_FRONTIER_BERRY_INTRO_WOMAN, BattleFrontier_OutsideWest_EventScript_AlreadyMetBerryWoman
+	faceplayer
+	msgbox BattleFrontier_OutsideWest_Text_BerryIntroWoman1, MSGBOX_DEFAULT
+	setflag FLAG_MET_FRONTIER_BERRY_INTRO_WOMAN
+	giveitem ITEM_WAILMER_PAIL
+	release
+	end
+
+BattleFrontier_OutsideWest_EventScript_AlreadyMetBerryWoman::
+	faceplayer
+	msgbox BattleFrontier_OutsideWest_Text_BerryIntroWoman2, MSGBOX_DEFAULT
+	release
+	end
+
+BattleFrontier_OutsideWest_Text_BerryIntroWoman1:
+	.string "Here at the BATTLE FRONTIER, we trainers\n"
+	.string "help each other out!\p"
+	.string "There's a whole network of us who trade\n"
+	.string "berries so we can all get the ones we\l"
+	.string "need!\p"
+	.string "Here, I'll help you get started, and maybe\n"
+	.string "you can pay it forward!$"
+
+BattleFrontier_OutsideWest_Text_BerryIntroWoman2:
+	.string "Hey! I hope your being a good member of\n"
+	.string "the community!\p"
+	.string "If you want to trade berries, go to the\n"
+	.string "lounge between the BATTLE PYRAMID and\l"
+	.string "the BATTLE PALACE.$"
