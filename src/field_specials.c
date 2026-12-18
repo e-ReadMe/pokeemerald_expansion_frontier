@@ -2394,7 +2394,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_2:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 6;
+        task->tNumItems = 7;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2555,6 +2555,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("VENUSAUR DOLL{CLEAR_TO 88}256BP"),
         COMPOUND_STRING("CHARIZARD DOLL{CLEAR_TO 88}256BP"),
         COMPOUND_STRING("BLASTOISE DOLL{CLEAR_TO 88}256BP"),
+        COMPOUND_STRING("REGISTEEL DOLL{CLEAR_TO 88}5BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_VITAMIN_VENDOR] =
