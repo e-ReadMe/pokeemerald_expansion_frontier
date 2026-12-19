@@ -1087,8 +1087,9 @@
 #define FRONTIER_MON_SUICUNE_6       1046
 #define FRONTIER_MON_MAY_SCEPTILE       1047
 #define FRONTIER_MON_MAY_LUDICOLO       1048
+#define FRONTIER_MON_GLACIA_REGICE       1049
 
 
-#define NUM_FRONTIER_MONS            1049//should be the last mon(suicune 6) + 1
+#define NUM_FRONTIER_MONS            1050//should be the last mon(suicune 6) + 1
 
 #endif //GUARD_CONSTANTS_BATTLE_FRONTIER_MONS_H
