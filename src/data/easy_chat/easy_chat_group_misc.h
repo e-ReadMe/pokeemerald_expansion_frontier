@@ -673,7 +673,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Misc[] = {
     },
     [EC_INDEX(EC_WORD_ARCHIE1)] =
     {
-        .text = COMPOUND_STRING("I always figured you were a big deal, but"),
+        .text = COMPOUND_STRING("I always knew you were a big deal, but"),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_ARCHIE2)] =
