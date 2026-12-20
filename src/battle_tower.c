@@ -119,6 +119,7 @@ const struct FacilityClass gTowerMaleFacilityClasses[FACILITY_CLASSES_MALE] =
     {FACILITY_CLASS_MAGMA_ADMIN_M, OBJ_EVENT_GFX_MAGMA_MEMBER_M},//43
     {FACILITY_CLASS_AQUA_LEADER_ARCHIE, OBJ_EVENT_GFX_ARCHIE},//44
     {FACILITY_CLASS_AQUA_ADMIN_M, OBJ_EVENT_GFX_AQUA_MEMBER_M},//45
+    {FACILITY_CLASS_LEADER_BROCK, OBJ_EVENT_GFX_BROCK},//46
 };
 
 const struct FacilityClass gTowerFemaleFacilityClasses[FACILITY_CLASSES_FEMALE] =
@@ -638,6 +639,7 @@ struct
     {FACILITY_CLASS_LEADER_TATE,        sPartnerTextsLass},
     {FACILITY_CLASS_LEADER_LIZA,        sPartnerTextsLass},
     {FACILITY_CLASS_LEADER_JUAN,        sPartnerTextsLass},
+    {FACILITY_CLASS_LEADER_BROCK,        sPartnerTextsLass},
     {FACILITY_CLASS_ELITE_FOUR_SIDNEY,        sPartnerTextsLass},
     {FACILITY_CLASS_ELITE_FOUR_PHOEBE,        sPartnerTextsLass},
     {FACILITY_CLASS_ELITE_FOUR_GLACIA,        sPartnerTextsLass},

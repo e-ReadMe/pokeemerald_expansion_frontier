@@ -7996,6 +7996,158 @@ const struct TrainerMon gBattleFrontierMons[NUM_FRONTIER_MONS] =
     .nature = NATURE_ADAMANT,
     .ball = BALL_POKE
 },
+[FRONTIER_MON_BROCK_ONIX] = {
+    .species = SPECIES_ONIX,
+    .moves = {MOVE_ROCK_SLIDE, MOVE_BIND, MOVE_DRAGON_BREATH, MOVE_SANDSTORM},
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ev = TRAINER_PARTY_EVS(170, 0, 170, 0, 0, 170),
+    .nature = NATURE_HARDY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_GOLEM] = {
+    .species = SPECIES_GOLEM,
+    .moves = {MOVE_EARTHQUAKE, MOVE_BODY_SLAM, MOVE_COUNTER, MOVE_ROCK_TOMB},
+    .heldItem = ITEM_QUICK_CLAW,
+    .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 0, 252),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_RELICANTH] = {
+    .species = SPECIES_RELICANTH,
+    .moves = {MOVE_ANCIENT_POWER, MOVE_WATER_PULSE, MOVE_HARDEN, MOVE_AMNESIA},
+    .heldItem = ITEM_LIECHI_BERRY,
+    .ev = TRAINER_PARTY_EVS(170, 0, 0, 0, 170, 170),
+    .nature = NATURE_SASSY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_OMASTAR] = {
+    .species = SPECIES_OMASTAR,
+    .moves = {MOVE_BUBBLE_BEAM, MOVE_SPIKE_CANNON, MOVE_TICKLE, MOVE_ANCIENT_POWER},
+    .heldItem = ITEM_SHELL_BELL,
+    .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 252, 0),
+    .nature = NATURE_QUIRKY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_KABUTOPS] = {
+    .species = SPECIES_KABUTOPS,
+    .moves = {MOVE_SLASH, MOVE_DIG, MOVE_FURY_CUTTER, MOVE_KNOCK_OFF},
+    .heldItem = ITEM_SCOPE_LENS,
+    .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_AERODACTYL] = {
+    .species = SPECIES_AERODACTYL,
+    .moves = {MOVE_ANCIENT_POWER, MOVE_DRAGON_BREATH, MOVE_AERIAL_ACE, MOVE_ROAR},
+    .heldItem = ITEM_KINGS_ROCK,
+    .ev = TRAINER_PARTY_EVS(170, 170, 0, 170, 0, 0),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_TYRANITAR] = {
+    .species = SPECIES_TYRANITAR,
+    .moves = {MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_THUNDERBOLT, MOVE_SURF},
+    .heldItem = ITEM_BRIGHT_POWDER,
+    .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 252, 0),
+    .nature = NATURE_HARDY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_RHYDON] = {
+    .species = SPECIES_RHYDON,
+    .moves = {MOVE_EARTHQUAKE, MOVE_ROCK_TOMB, MOVE_SCARY_FACE, MOVE_BRICK_BREAK},
+    .heldItem = ITEM_QUICK_CLAW,
+    .ev = TRAINER_PARTY_EVS(170, 170, 0, 0, 0, 170),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_MAROWAK] = {
+    .species = SPECIES_MAROWAK,
+    .moves = {MOVE_BONEMERANG, MOVE_ROCK_SLIDE, MOVE_ICY_WIND, MOVE_HEADBUTT},
+    .heldItem = ITEM_THICK_CLUB,
+    .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_NINETALES] = {
+    .species = SPECIES_NINETALES,
+    .moves = {MOVE_FLAMETHROWER, MOVE_ROAR, MOVE_CONFUSE_RAY, MOVE_WILL_O_WISP},
+    .heldItem = ITEM_RAWST_BERRY,
+    .ev = TRAINER_PARTY_EVS(0, 0, 0, 252, 252, 0),
+    .nature = NATURE_MODEST,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_CROBAT] = {
+    .species = SPECIES_CROBAT,
+    .moves = {MOVE_SLUDGE_BOMB, MOVE_BITE, MOVE_ASTONISH, MOVE_SCREECH},
+    .heldItem = ITEM_KINGS_ROCK,
+    .ev = TRAINER_PARTY_EVS(170, 170, 0, 0, 170, 0),
+    .nature = NATURE_QUIRKY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_DUGTRIO] = {
+    .species = SPECIES_DUGTRIO,
+    .moves = {MOVE_EARTHQUAKE, MOVE_TRI_ATTACK, MOVE_SLASH, MOVE_SAND_TOMB},
+    .heldItem = ITEM_SOFT_SAND,
+    .ev = TRAINER_PARTY_EVS(0, 252, 0, 252, 0, 0),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_PINSIR] = {
+    .species = SPECIES_PINSIR,
+    .moves = {MOVE_SUBMISSION, MOVE_FOCUS_ENERGY, MOVE_SWORDS_DANCE, MOVE_REVENGE},
+    .heldItem = ITEM_BLACK_BELT,
+    .ev = TRAINER_PARTY_EVS(252, 252, 0, 0, 0, 0),
+    .nature = NATURE_NAUGHTY,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_FORRETRESS] = {
+    .species = SPECIES_FORRETRESS,
+    .moves = {MOVE_DOUBLE_EDGE, MOVE_ROCK_SLIDE, MOVE_LIGHT_SCREEN, MOVE_SPIKES},
+    .heldItem = ITEM_FOCUS_BAND,
+    .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 0, 252),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_STEELIX] = {
+    .species = SPECIES_STEELIX,
+    .moves = {MOVE_EARTHQUAKE, MOVE_DRAGON_BREATH, MOVE_ROCK_TOMB, MOVE_ROAR},
+    .heldItem = ITEM_SITRUS_BERRY,
+    .ev = TRAINER_PARTY_EVS(0, 252, 0, 0, 0, 252),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_HERACROSS] = {
+    .species = SPECIES_HERACROSS,
+    .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_ROCK_TOMB, MOVE_COUNTER},
+    .heldItem = ITEM_FOCUS_BAND,
+    .ev = TRAINER_PARTY_EVS(0, 252, 252, 0, 0, 0),
+    .nature = NATURE_ADAMANT,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_SLOWBRO] = {
+    .species = SPECIES_SLOWBRO,
+    .moves = {MOVE_SURF, MOVE_RAIN_DANCE, MOVE_HEADBUTT, MOVE_ICE_PUNCH},
+    .heldItem = ITEM_SHELL_BELL,
+    .ev = TRAINER_PARTY_EVS(252, 0, 0, 0, 0, 252),
+    .nature = NATURE_QUIET,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_URSARING] = {
+    .species = SPECIES_URSARING,
+    .moves = {MOVE_MEGA_KICK, MOVE_CRUNCH, MOVE_AERIAL_ACE, MOVE_COUNTER},
+    .heldItem = ITEM_QUICK_CLAW,
+    .ev = TRAINER_PARTY_EVS(170, 170, 0, 0, 170, 0),
+    .nature = NATURE_DOCILE,
+    .ball = BALL_POKE
+},
+[FRONTIER_MON_BROCK_SHUCKLE] = {
+    .species = SPECIES_SHUCKLE,
+    .moves = {MOVE_ROLLOUT, MOVE_DEFENSE_CURL, MOVE_SLEEP_TALK, MOVE_REST},
+    .heldItem = ITEM_CHESTO_BERRY,
+    .ev = TRAINER_PARTY_EVS(0, 0, 252, 0, 0, 252),
+    .nature = NATURE_BRAVE,
+    .ball = BALL_POKE
+},
 
 
 //---------------- high tier battle teams. only level 50+ ---------------------------------------

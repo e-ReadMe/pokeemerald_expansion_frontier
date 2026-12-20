@@ -49,8 +49,9 @@
 #define FRONTIER_TRAINER_MATT           21
 #define FRONTIER_TRAINER_SHELLY         22
 #define FRONTIER_TRAINER_LIZA           23
+#define FRONTIER_TRAINER_BROCK          24
 //#define FRONTIER_TRAINER_LAUREN         23
-#define FRONTIER_TRAINER_KIPP           24
+//#define FRONTIER_TRAINER_KIPP           24
 #define FRONTIER_TRAINER_JASON          25
 #define FRONTIER_TRAINER_JOHN           26
 #define FRONTIER_TRAINER_ANN            27

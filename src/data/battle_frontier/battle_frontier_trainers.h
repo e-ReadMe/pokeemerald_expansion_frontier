@@ -193,6 +193,14 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechLose = {EC_WORD_SHELLY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_SHELLY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
         .monSet = (const u16[]){FRONTIER_MONS_SHELLY}
     },
+    [FRONTIER_TRAINER_BROCK] = {
+        .facilityClass = FACILITY_CLASS_LEADER_BROCK,
+        .trainerName = _("Brock"),
+        .speechBefore = {EC_WORD_BROCK1, EC_WORD_BROCK2, EC_WORD_BROCK3, EC_WORD_BROCK4},
+        .speechWin = {EC_WORD_BROCK9, EC_WORD_BROCK10, EC_WORD_BROCK11, EC_WORD_BROCK12},
+        .speechLose = {EC_WORD_BROCK5, EC_WORD_BROCK6, EC_WORD_BROCK7, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_BROCK}
+    },
 /*     [FRONTIER_TRAINER_BRADY] = {
         .facilityClass = FACILITY_CLASS_YOUNGSTER,
         .trainerName = _("BRADY"),
@@ -384,7 +392,7 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechWin = {EC_WORD_I, EC_WORD_SAID, EC_WORD_I_WAS, EC_WORD_OLD, EC_WORD_BUT, EC_WORD_GOOD},
         .speechLose = {EC_WORD_WHAT, EC_WORD_A, EC_WORD_WEIRD, EC_WORD_DREAM, EC_WORD_THAT_WAS, EC_WORD_EXCL},
         .monSet = (const u16[]){FRONTIER_MONS_CAMPER_PICNICKER_1}
-    },*/
+    },
     [FRONTIER_TRAINER_KIPP] = {
         .facilityClass = FACILITY_CLASS_TUBER_M,
         .trainerName = _("KIPP"),
@@ -392,7 +400,7 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechWin = {EC_WORD_YEAH, EC_WORD_EXCL, EC_WORD_I_AM, EC_WORD_OFF, EC_WORD_TO, EC_MOVE2(SURF)},
         .speechLose = {EC_WORD_OH, EC_WORD_NO, EC_WORD_EXCL, EC_WORD_A, EC_MOVE(WHIRLPOOL), EC_WORD_EXCL},
         .monSet = (const u16[]){FRONTIER_MONS_TUBER_1}
-    },
+    },*/
     [FRONTIER_TRAINER_JASON] = {
         .facilityClass = FACILITY_CLASS_TUBER_M,
         .trainerName = _("JASON"),

@@ -731,4 +731,69 @@ const struct EasyChatWordInfo gEasyChatGroup_Misc[] = {
         .text = COMPOUND_STRING("You're disgustingly strong!"),
         .enabled = FALSE,
     },
+    [EC_INDEX(EC_WORD_BROCK1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK9)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK5)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK6)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK7)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK13)] =
+    {
+        .text = COMPOUND_STRING("Let's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BROCK12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
 };
