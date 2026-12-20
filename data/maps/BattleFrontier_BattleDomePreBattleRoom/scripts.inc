@@ -220,6 +220,7 @@ BattleFrontier_BattleDomePreBattleRoom_EventScript_ReturnFromBattle::
 	playfanfare MUS_HEAL
 	waitfanfare
 	special HealPlayerParty
+	frontier_givepoints
 	call BattleFrontier_BattleDomePreBattleRoom_EventScript_RoundCompleteMessage
 	fadescreen FADE_TO_BLACK
 	dome_showstatictourneytree
