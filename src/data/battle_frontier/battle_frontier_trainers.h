@@ -201,6 +201,246 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechLose = {EC_WORD_BROCK5, EC_WORD_BROCK6, EC_WORD_BROCK7, EC_EMPTY_WORD},
         .monSet = (const u16[]){FRONTIER_MONS_BROCK}
     },
+    [FRONTIER_TRAINER_MISTY] = {
+        .facilityClass = FACILITY_CLASS_LEADER_MISTY,
+        .trainerName = _("Misty"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_MISTY}
+    },
+    [FRONTIER_TRAINER_LTSURGE] = {
+        .facilityClass = FACILITY_CLASS_LEADER_LTSURGE,
+        .trainerName = _("Surge"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_LTSURGE}
+    },
+    [FRONTIER_TRAINER_ERIKA] = {
+        .facilityClass = FACILITY_CLASS_LEADER_ERIKA,
+        .trainerName = _("Erika"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_ERIKA}
+    },
+    [FRONTIER_TRAINER_SABRINA] = {
+        .facilityClass = FACILITY_CLASS_LEADER_SABRINA,
+        .trainerName = _("Sabrina"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_SABRINA}
+    },
+    [FRONTIER_TRAINER_KOGA] = {
+        .facilityClass = FACILITY_CLASS_LEADER_KOGA,
+        .trainerName = _("Koga"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_KOGA}
+    },
+    [FRONTIER_TRAINER_BLAINE] = {
+        .facilityClass = FACILITY_CLASS_LEADER_BLAINE,
+        .trainerName = _("Blaine"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_BLAINE}
+    },
+    [FRONTIER_TRAINER_GIOVANNI] = {
+        .facilityClass = FACILITY_CLASS_LEADER_GIOVANNI,
+        .trainerName = _("Giovani"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_GIOVANNI}
+    },
+    [FRONTIER_TRAINER_BRUNO] = {
+        .facilityClass = FACILITY_CLASS_ELITE_FOUR_BRUNO,
+        .trainerName = _("Bruno"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_BRUNO}
+    },
+    [FRONTIER_TRAINER_LORELEI] = {
+        .facilityClass = FACILITY_CLASS_ELITE_FOUR_LORELEI,
+        .trainerName = _("Lorelei"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_LORELEI}
+    },
+    [FRONTIER_TRAINER_AGATHA] = {
+        .facilityClass = FACILITY_CLASS_ELITE_FOUR_AGATHA,
+        .trainerName = _("Agatha"),
+        .speechBefore = {EC_WORD_YOU_RE, EC_WORD_REALLY, EC_WORD_NOT_VERY, EC_WORD_SCARY, EC_WORD_AT, EC_WORD_ALL},
+        .speechWin = {EC_WORD_IT_S, EC_WORD_SAD, EC_WORD_TO, EC_WORD_SEE, EC_WORD_YOU, EC_MOVE2(STRUGGLE)},
+        .speechLose = {EC_WORD_THIS, EC_WORD_CAN_T, EC_WORD_BE, EC_WORD_HAPPENING, EC_WORD_TO_ME, EC_WORD_EXCL},
+        .monSet = (const u16[]){FRONTIER_MONS_AGATHA}
+    },
+    [FRONTIER_TRAINER_LANCE] = {
+        .facilityClass = FACILITY_CLASS_CHAMPION_LANCE,
+        .trainerName = _("Lance"),
+        .speechBefore = {EC_WORD_STEVEN1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_STEVEN2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_STEVEN3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_STEVEN4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_LANCE}
+    },
+    [FRONTIER_TRAINER_RED] = {
+        .facilityClass = FACILITY_CLASS_RED,
+        .trainerName = _("Red"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_RED}
+    },
+    [FRONTIER_TRAINER_BLUE] = {
+        .facilityClass = FACILITY_CLASS_BLUE,
+        .trainerName = _("Blue"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_BLUE}
+    },
+    [FRONTIER_TRAINER_LEAF] = {
+        .facilityClass = FACILITY_CLASS_LEAF,
+        .trainerName = _("Green"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_LEAF}
+    },
+    [FRONTIER_TRAINER_FALKNER] = {
+        .facilityClass = FACILITY_CLASS_LEADER_FALKNER,
+        .trainerName = _("Falkner"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_FALKNER}
+    },
+    [FRONTIER_TRAINER_BUGSY] = {
+        .facilityClass = FACILITY_CLASS_LEADER_BUGSY,
+        .trainerName = _("Bugsy"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_BUGSY}
+    },
+    [FRONTIER_TRAINER_WHITNEY] = {
+        .facilityClass = FACILITY_CLASS_LEADER_WHITNEY,
+        .trainerName = _("Witney"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_WHITNEY}
+    },
+    [FRONTIER_TRAINER_MORTY] = {
+        .facilityClass = FACILITY_CLASS_LEADER_MORTY,
+        .trainerName = _("Morty"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_MORTY}
+    },
+    [FRONTIER_TRAINER_CHUCK] = {
+        .facilityClass = FACILITY_CLASS_LEADER_CHUCK,
+        .trainerName = _("Chuck"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_CHUCK}
+    },
+    [FRONTIER_TRAINER_JASMINE] = {
+        .facilityClass = FACILITY_CLASS_LEADER_JASMINE,
+        .trainerName = _("Jasmine"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_JASMINE}
+    },
+    [FRONTIER_TRAINER_PRYCE] = {
+        .facilityClass = FACILITY_CLASS_LEADER_PRYCE,
+        .trainerName = _("Pryce"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_PRYCE}
+    },
+    [FRONTIER_TRAINER_CLAIR] = {
+        .facilityClass = FACILITY_CLASS_LEADER_CLAIR,
+        .trainerName = _("Clair"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_CLAIR}
+    },
+    [FRONTIER_TRAINER_WILL] = {
+        .facilityClass = FACILITY_CLASS_ELITE_FOUR_WILL,
+        .trainerName = _("Will"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_WILL}
+    },
+    [FRONTIER_TRAINER_KAREN] = {
+        .facilityClass = FACILITY_CLASS_ELITE_FOUR_KAREN,
+        .trainerName = _("Karen"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_KAREN}
+    },
+    [FRONTIER_TRAINER_SILVER] = {
+        .facilityClass = FACILITY_CLASS_SILVER,
+        .trainerName = _("Silver"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_SILVER}
+    },
+    [FRONTIER_TRAINER_PETREL] = {
+        .facilityClass = FACILITY_CLASS_PETREL,
+        .trainerName = _("Petrel"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_PETREL}
+    },
+    [FRONTIER_TRAINER_ARIANA] = {
+        .facilityClass = FACILITY_CLASS_ARIANA,
+        .trainerName = _("Ariana"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_ARIANA}
+    },
+    [FRONTIER_TRAINER_ARCHER] = {
+        .facilityClass = FACILITY_CLASS_ARCHER,
+        .trainerName = _("Archer"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_ARCHER}
+    },
+    [FRONTIER_TRAINER_ETHAN] = {
+        .facilityClass = FACILITY_CLASS_ETHAN,
+        .trainerName = _("Ethan"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_ETHAN}
+    },
+    [FRONTIER_TRAINER_LYRA] = {
+        .facilityClass = FACILITY_CLASS_LYRA,
+        .trainerName = _("Lyra"),
+        .speechBefore = {EC_WORD_MAY1, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY2, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechWin = {EC_WORD_GOOD, EC_WORD_GAME, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .speechLose = {EC_WORD_MAY3, EC_EMPTY_WORD, EC_EMPTY_WORD, EC_WORD_MAY4, EC_EMPTY_WORD, EC_EMPTY_WORD},
+        .monSet = (const u16[]){FRONTIER_MONS_LYRA}
+    },
 /*     [FRONTIER_TRAINER_BRADY] = {
         .facilityClass = FACILITY_CLASS_YOUNGSTER,
         .trainerName = _("BRADY"),
@@ -400,7 +640,7 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechWin = {EC_WORD_YEAH, EC_WORD_EXCL, EC_WORD_I_AM, EC_WORD_OFF, EC_WORD_TO, EC_MOVE2(SURF)},
         .speechLose = {EC_WORD_OH, EC_WORD_NO, EC_WORD_EXCL, EC_WORD_A, EC_MOVE(WHIRLPOOL), EC_WORD_EXCL},
         .monSet = (const u16[]){FRONTIER_MONS_TUBER_1}
-    },*/
+    },
     [FRONTIER_TRAINER_JASON] = {
         .facilityClass = FACILITY_CLASS_TUBER_M,
         .trainerName = _("JASON"),
@@ -641,7 +881,7 @@ const struct BattleFrontierTrainer gBattleFrontierTrainers[FRONTIER_TRAINERS_COU
         .speechWin = {EC_WORD_HOW, EC_WORD_I, EC_MOVE2(MEDITATE), EC_WORD_IS, EC_WORD_JUST, EC_WORD_BEAUTIFUL},
         .speechLose = {EC_WORD_I, EC_WORD_WILL, EC_MOVE2(MEDITATE), EC_WORD_FOR, EC_WORD_A, EC_MOVE2(CALM_MIND)},
         .monSet = (const u16[]){FRONTIER_MONS_BUG_MANIAC_1}
-    },
+    },*/
     [FRONTIER_TRAINER_BRYSON] = {
         .facilityClass = FACILITY_CLASS_BUG_MANIAC,
         .trainerName = _("BRYSON"),

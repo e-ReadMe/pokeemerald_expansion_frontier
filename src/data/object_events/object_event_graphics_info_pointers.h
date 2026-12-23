@@ -325,6 +325,21 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Koga;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sabrina;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Blaine;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Giovanni;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Whitney;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Morty;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Chuck;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pryce;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Will;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Karen;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Silver;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Petrel;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ariana;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Archer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ethan;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lyra;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_MomFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Celio;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TeachyTVHost;
@@ -632,8 +647,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_UNION_ROOM_NURSE] =         &gObjectEventGraphicsInfo_UnionRoomAttendant,
     [OBJ_EVENT_GFX_SUDOWOODO] =                &gObjectEventGraphicsInfo_Sudowoodo,
     [OBJ_EVENT_GFX_MEW] =                      &gObjectEventGraphicsInfo_Mew,
-    [OBJ_EVENT_GFX_RED] =                      &gObjectEventGraphicsInfo_Red,
-    [OBJ_EVENT_GFX_LEAF] =                     &gObjectEventGraphicsInfo_Leaf,
     [OBJ_EVENT_GFX_DEOXYS] =                   &gObjectEventGraphicsInfo_Deoxys,
     [OBJ_EVENT_GFX_DEOXYS_TRIANGLE] =          &gObjectEventGraphicsInfo_BirthIslandStone,
     [OBJ_EVENT_GFX_BRANDON] =                  &gObjectEventGraphicsInfo_Brandon,
@@ -646,6 +659,35 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LIGHT_SPRITE] =             &gObjectEventGraphicsInfo_BallLight,
     [OBJ_EVENT_GFX_APRICORN_TREE] =            &gObjectEventGraphicsInfo_ApricornTree,
     [OBJ_EVENT_GFX_BROCK]                    = &gObjectEventGraphicsInfo_Brock,
+    [OBJ_EVENT_GFX_MISTY]                    = &gObjectEventGraphicsInfo_Misty,
+    [OBJ_EVENT_GFX_LT_SURGE]                    = &gObjectEventGraphicsInfo_LtSurge,
+    [OBJ_EVENT_GFX_ERIKA]                    = &gObjectEventGraphicsInfo_Erika,
+    [OBJ_EVENT_GFX_SABRINA]                    = &gObjectEventGraphicsInfo_Sabrina,
+    [OBJ_EVENT_GFX_KOGA]                    = &gObjectEventGraphicsInfo_Koga,
+    [OBJ_EVENT_GFX_BLAINE]                    = &gObjectEventGraphicsInfo_Blaine,
+    [OBJ_EVENT_GFX_GIOVANNI]                    = &gObjectEventGraphicsInfo_Giovanni,
+    [OBJ_EVENT_GFX_BRUNO]                    = &gObjectEventGraphicsInfo_Bruno,
+    [OBJ_EVENT_GFX_AGATHA]                    = &gObjectEventGraphicsInfo_Agatha,
+    [OBJ_EVENT_GFX_LORELEI]                    = &gObjectEventGraphicsInfo_Lorelei,
+    [OBJ_EVENT_GFX_LANCE]                    = &gObjectEventGraphicsInfo_Lance,
+    [OBJ_EVENT_GFX_RED]                    = &gObjectEventGraphicsInfo_Red,
+    [OBJ_EVENT_GFX_BLUE]                    = &gObjectEventGraphicsInfo_Blue,
+    [OBJ_EVENT_GFX_LEAF]                    = &gObjectEventGraphicsInfo_Leaf,
+    [OBJ_EVENT_GFX_FALKNER]                    = &gObjectEventGraphicsInfo_Falkner,
+    [OBJ_EVENT_GFX_WHITNEY]                    = &gObjectEventGraphicsInfo_Whitney,
+    [OBJ_EVENT_GFX_MORTY]                    = &gObjectEventGraphicsInfo_Morty,
+    [OBJ_EVENT_GFX_CHUCK]                    = &gObjectEventGraphicsInfo_Chuck,
+    [OBJ_EVENT_GFX_JASMINE]                    = &gObjectEventGraphicsInfo_Jasmine,
+    [OBJ_EVENT_GFX_PRYCE]                    = &gObjectEventGraphicsInfo_Pryce,
+    [OBJ_EVENT_GFX_CLAIR]                    = &gObjectEventGraphicsInfo_Clair,
+    [OBJ_EVENT_GFX_WILL]                    = &gObjectEventGraphicsInfo_Will,
+    [OBJ_EVENT_GFX_KAREN]                    = &gObjectEventGraphicsInfo_Karen,
+    [OBJ_EVENT_GFX_SILVER]                    = &gObjectEventGraphicsInfo_Silver,
+    [OBJ_EVENT_GFX_PETREL]                    = &gObjectEventGraphicsInfo_Petrel,
+    [OBJ_EVENT_GFX_ARIANA]                    = &gObjectEventGraphicsInfo_Ariana,
+    [OBJ_EVENT_GFX_ARCHER]                    = &gObjectEventGraphicsInfo_Archer,
+    [OBJ_EVENT_GFX_ETHAN]                    = &gObjectEventGraphicsInfo_Ethan,
+    [OBJ_EVENT_GFX_LYRA]                    = &gObjectEventGraphicsInfo_Lyra,
 #if IS_FRLG
     [OBJ_EVENT_GFX_RED_NORMAL] =               &gObjectEventGraphicsInfo_RedNormal,
     [OBJ_EVENT_GFX_RED_BIKE] =                 &gObjectEventGraphicsInfo_RedBike,

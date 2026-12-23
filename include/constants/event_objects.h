@@ -162,6 +162,22 @@ enum
     OBJ_EVENT_GFX_WALLACE,
     OBJ_EVENT_GFX_STEVEN,
     OBJ_EVENT_GFX_WALLY,
+    OBJ_EVENT_GFX_FALKNER,
+    OBJ_EVENT_GFX_BUGSY,
+    OBJ_EVENT_GFX_WHITNEY,
+    OBJ_EVENT_GFX_MORTY,
+    OBJ_EVENT_GFX_CHUCK,
+    OBJ_EVENT_GFX_JASMINE,
+    OBJ_EVENT_GFX_PRYCE,
+    OBJ_EVENT_GFX_CLAIR,
+    OBJ_EVENT_GFX_WILL,
+    OBJ_EVENT_GFX_KAREN,
+    OBJ_EVENT_GFX_SILVER,
+    OBJ_EVENT_GFX_PETREL,
+    OBJ_EVENT_GFX_ARIANA,
+    OBJ_EVENT_GFX_ARCHER,
+    OBJ_EVENT_GFX_ETHAN,
+    OBJ_EVENT_GFX_LYRA,
     OBJ_EVENT_GFX_LITTLE_BOY_3,
     OBJ_EVENT_GFX_BRENDAN_FISHING,
     OBJ_EVENT_GFX_MAY_FISHING,
@@ -570,6 +586,36 @@ enum
 #define OBJ_EVENT_PAL_TAG_SEAGALLOP               0x1132
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                 0x1133
 #define OBJ_EVENT_PAL_TAG_BROCK                   0x1134
+#define OBJ_EVENT_PAL_TAG_MISTY                   0x1135
+#define OBJ_EVENT_PAL_TAG_LT_SURGE                0x1136
+#define OBJ_EVENT_PAL_TAG_ERIKA                   0x1137
+#define OBJ_EVENT_PAL_TAG_SABRINA                 0x1138
+#define OBJ_EVENT_PAL_TAG_KOGA                    0x1139
+#define OBJ_EVENT_PAL_TAG_BLAINE                  0x113A
+#define OBJ_EVENT_PAL_TAG_GIOVANNI                0x113B
+#define OBJ_EVENT_PAL_TAG_BRUNO                   0x113C
+#define OBJ_EVENT_PAL_TAG_LORELEI                 0x113D
+#define OBJ_EVENT_PAL_TAG_AGATHA                  0x113E
+#define OBJ_EVENT_PAL_TAG_LANCE                   0x113F
+#define OBJ_EVENT_PAL_TAG_RED                     0x1140
+#define OBJ_EVENT_PAL_TAG_BLUE                    0x1141
+#define OBJ_EVENT_PAL_TAG_LEAF                    0x1142
+#define OBJ_EVENT_PAL_TAG_FALKNER                 0x1143
+#define OBJ_EVENT_PAL_TAG_BUGSY                   0x1144
+#define OBJ_EVENT_PAL_TAG_WHITNEY                 0x1145
+#define OBJ_EVENT_PAL_TAG_MORTY                   0x1146
+#define OBJ_EVENT_PAL_TAG_CHUCK                   0x1147
+#define OBJ_EVENT_PAL_TAG_JASMINE                 0x1148
+#define OBJ_EVENT_PAL_TAG_PRYCE                   0x1149
+#define OBJ_EVENT_PAL_TAG_CLAIR                   0x114A
+#define OBJ_EVENT_PAL_TAG_WILL                    0x114B
+#define OBJ_EVENT_PAL_TAG_KAREN                   0x114C
+#define OBJ_EVENT_PAL_TAG_SILVER                  0x114D
+#define OBJ_EVENT_PAL_TAG_PETREL                  0x114E
+#define OBJ_EVENT_PAL_TAG_ARIANA                  0x114F
+#define OBJ_EVENT_PAL_TAG_ARCHER                  0x1150
+#define OBJ_EVENT_PAL_TAG_ETHAN                   0x1151
+#define OBJ_EVENT_PAL_TAG_LYRA                    0x1152
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

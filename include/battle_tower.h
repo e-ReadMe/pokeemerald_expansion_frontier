@@ -21,8 +21,8 @@ struct FacilityClass {
     u16 gfxId;
 };
 
-#define FACILITY_CLASSES_MALE   46
-#define FACILITY_CLASSES_FEMALE 29
+#define FACILITY_CLASSES_MALE   64
+#define FACILITY_CLASSES_FEMALE 41
 //make sure these numbers match up with the number of entries in src/battle_tower.c
 extern const struct FacilityClass gTowerMaleFacilityClasses[FACILITY_CLASSES_MALE];
 extern const struct FacilityClass gTowerFemaleFacilityClasses[FACILITY_CLASSES_FEMALE];
