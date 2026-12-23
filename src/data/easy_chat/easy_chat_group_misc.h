@@ -796,4 +796,1804 @@ const struct EasyChatWordInfo gEasyChatGroup_Misc[] = {
         .text = COMPOUND_STRING("top-level competition as well!"),
         .enabled = FALSE,
     },
+    [EC_INDEX(EC_WORD_MISTY1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY10)] =
+    {
+        .text = COMPOUND_STRING("Let's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY11)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MISTY12)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE10)] =
+    {
+        .text = COMPOUND_STRING("Let's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE11)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LTSURGE12)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA10)] =
+    {
+        .text = COMPOUND_STRING("Let's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA11)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ERIKA12)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SABRINA12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KOGA12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLAINE12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_GIOVANNI12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BRUNO12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LORELEI12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_AGATHA12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LANCE12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_RED12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BLUE12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LEAF12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_FALKNER12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_BUGSY12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WHITNEY12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_MORTY12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CHUCK12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_JASMINE12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PRYCE12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_CLAIR12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_WILL12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_KAREN12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_SILVER12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_PETREL12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARIANA12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ARCHER12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_ETHAN12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA1)] =
+    {
+        .text = COMPOUND_STRING("My pokemon are impervious to most\nphysical attacks\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA2)] =
+    {
+        .text = COMPOUND_STRING("You'll have a hard time inflicting"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA3)] =
+    {
+        .text = COMPOUND_STRING("any damage.\n Come on!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA4)] =
+    {
+        .text = COMPOUND_STRING("Show me your best!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA5)] =
+    {
+        .text = COMPOUND_STRING("Awesome!\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA6)] =
+    {
+        .text = COMPOUND_STRING("I really enjoyed our battle!\nThe world is huge. There's many\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA7)] =
+    {
+        .text = COMPOUND_STRING("strong trainers like you."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA8)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too.\nLet's battle again!"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA9)] =
+    {
+        .text = COMPOUND_STRING("I'm going to get stronger, too."),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA10)] =
+    {
+        .text = COMPOUND_STRING("That was a really great battle.\p"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA11)] =
+    {
+        .text = COMPOUND_STRING("I guess my rock-hard defense works in\n"),
+        .enabled = FALSE,
+    },
+    [EC_INDEX(EC_WORD_LYRA12)] =
+    {
+        .text = COMPOUND_STRING("top-level competition as well!"),
+        .enabled = FALSE,
+    },
 };
