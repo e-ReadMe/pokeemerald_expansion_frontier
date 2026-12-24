@@ -547,3 +547,25 @@ BattleFrontier_ExchangeServiceCorner_Text_ShellBellDesc::
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
 	.string "A hold item that raises the\n"
 	.string "critical-hit rate.$"
+
+
+BattlePointMart_EventScript::
+    lock
+    faceplayer
+    msgbox BattlePointMart_Text_Welcome, MSGBOX_DEFAULT
+    pokemartbp BattlePointMart_Items
+    end
+
+    .align 2
+BattlePointMart_Items:
+    .2byte ITEM_PROTEIN, 2
+    .2byte ITEM_IRON, 2
+    .2byte ITEM_CALCIUM, 2
+    .2byte ITEM_CARBOS, 5
+    .2byte ITEM_ZINC, 5
+    pokemartbplistend
+
+BattlePointMart_Text_Welcome:
+    .string "Welcome! How can I help you?$"
+
+

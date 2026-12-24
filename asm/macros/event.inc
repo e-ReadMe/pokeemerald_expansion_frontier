@@ -1314,6 +1314,20 @@
 	.4byte \products
 	.endm
 
+	@ Opens the Battle Point Mart, offering the specified products for sale.
+	@ Each product consists of an item ID followed by its BP cost.
+	.macro pokemartbp products:req
+	.byte SCR_OP_POKEMARTBP
+	.4byte \products
+	.endm
+
+	@ Used as the endpoint for a Battle Point Mart item list
+	.macro pokemartbplistend
+	.2byte ITEM_NONE, 0
+	release
+	end
+	.endm
+
 	@ Starts up the slot machine minigame. id is a SLOT_MACHINE_* value that influences probabilities of certain reel outcomes.
 	.macro playslotmachine id:req
 	.byte SCR_OP_PLAYSLOTMACHINE
