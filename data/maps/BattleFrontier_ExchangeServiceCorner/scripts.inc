@@ -563,6 +563,13 @@ BattlePointMart_Items:
     .2byte ITEM_CALCIUM, 2
     .2byte ITEM_CARBOS, 5
     .2byte ITEM_ZINC, 5
+	.2byte ITEM_ORAN_BERRY, 20
+	.2byte ITEM_SITRUS_BERRY, 1
+	.2byte ITEM_LEFTOVERS, 2
+	pokemartbpmon SPECIES_GENGAR, 1
+	pokemartbpmon SPECIES_LATIOS, 4
+	.2byte ITEM_TM_FOCUS_PUNCH, 1
+	.2byte ITEM_ACRO_BIKE, 1
     pokemartbplistend
 
 BattlePointMart_Text_Welcome:
