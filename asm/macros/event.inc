@@ -1315,10 +1315,16 @@
 	.endm
 
 	@ Opens the Battle Point Mart, offering the specified products for sale.
-	@ Each product consists of an item ID followed by its BP cost.
+	@ Each product consists of an item/species ID followed by its BP cost.
+	@ Use pokemartbpmon for Pokémon entries.
 	.macro pokemartbp products:req
 	.byte SCR_OP_POKEMARTBP
 	.4byte \products
+	.endm
+
+	@ Adds a Pokémon to a Battle Point Mart. Pokémon are given at level 50.
+	.macro pokemartbpmon species:req, price:req
+    .2byte (\species + 0x8000), \price
 	.endm
 
 	@ Used as the endpoint for a Battle Point Mart item list

@@ -25,6 +25,8 @@
 #include "overworld.h"
 #include "palette.h"
 #include "party_menu.h"
+#include "pokemon.h"
+#include "pokemon_icon.h"
 #include "scanline_effect.h"
 #include "script.h"
 #include "shop.h"
@@ -46,9 +48,13 @@
 #define TAG_ITEM_ICON_BASE 9110 // immune to time blending
 
 #define MAX_ITEMS_SHOWN 8
+
+#define BP_MART_POKEMON_FLAG 0x8000
+#define BP_MART_ENTRY_ID_MASK 0x7FFF
 #define SHOP_MENU_PALETTE_ID (gMapHeader.mapLayout->isFrlg ? 11 : 12)
 
 static const u8 sText_YouDontHaveEnoughBP[] = _("You don't have enough BP.");
+static const u8 sText_BattlePointMartPokemonDescription[] = _("A Pokemon swiped\n" "from the Battle\n" "Factory.");
 
 enum {
     WIN_BUY_SELL_QUIT,
@@ -109,6 +115,8 @@ struct ShopData
     u8 scrollIndicatorsTaskId;
     u8 iconSlot;
     u8 itemSpriteIds[2];
+    u8 monIconSpriteId;
+    u16 monIconSpecies;
     s16 viewportObjects[OBJECT_EVENTS_COUNT][5];
 };
 
@@ -133,9 +141,11 @@ static void BuyMenuBuildListMenuTemplate(void);
 static void BuyMenuInitBgs(void);
 static void BuyMenuInitWindows(void);
 static void BuyMenuDecompressBgGraphics(void);
-static void BuyMenuSetListEntry(struct ListMenuItem *, enum Item, u8 *);
+static void BuyMenuSetListEntry(struct ListMenuItem *, u16, u8 *);
 static void BuyMenuAddItemIcon(enum Item, u8);
 static void BuyMenuRemoveItemIcon(enum Item, u8);
+static void BuyMenuAddPokemonIcon(enum Species);
+static void BuyMenuRemovePokemonIcon(void);
 static void BuyMenuPrint(u8 windowId, const u8 *text, u8 x, u8 y, s8 speed, u8 colorSet);
 static void BuyMenuDrawMapGraphics(void);
 static void BuyMenuCopyMenuBgToBg1TilemapBuffer(void);
@@ -163,6 +173,9 @@ static void Task_HandleShopMenuSell(u8 taskId);
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list);
 static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y);
 static void BuyMenuPrintBattlePoints(u8 windowId);
+static bool8 IsBattlePointMartPokemon(u16 entryId);
+static u16 GetBattlePointMartPokemonSpecies(u16 entryId);
+u32 ScriptGiveMon(enum Species species, u8 level, enum Item item);
 
 static const struct YesNoFuncTable sShopPurchaseYesNoFuncs =
 {
@@ -407,6 +420,16 @@ static void SetShopItemsForSale(const u16 *items)
     }
 }
 
+static bool8 IsBattlePointMartPokemon(u16 entryId)
+{
+    return (sMartInfo.martType == MART_TYPE_BATTLEPOINT && (entryId & BP_MART_POKEMON_FLAG));
+}
+
+static u16 GetBattlePointMartPokemonSpecies(u16 entryId)
+{
+    return entryId & BP_MART_ENTRY_ID_MASK;
+}
+
 static void SetBattlePointShopItemsForSale(const struct BattlePointMartItem *items)
 {
     sMartInfo.battlePointItemList = items;
@@ -491,8 +514,13 @@ void CB2_ExitSellMenu(void)
 
 static void Task_HandleShopMenuQuit(u8 taskId)
 {
-    ClearStdWindowAndFrameToTransparent(sMartInfo.windowId, 2); // Incorrect use, making it not copy it to vram.
+    // Clear the field dialogue box.
+    EraseFieldMessageBox(TRUE);
+
+    // Clear and remove the Buy / Quit menu.
+    ClearStdWindowAndFrameToTransparent(sMartInfo.windowId, TRUE);
     RemoveWindow(sMartInfo.windowId);
+
     TryPutSmartShopperOnAir();
     UnlockPlayerFieldControls();
     DestroyTask(taskId);
@@ -570,6 +598,8 @@ static void CB2_InitBuyMenu(void)
         sShopData->scrollIndicatorsTaskId = TASK_NONE;
         sShopData->itemSpriteIds[0] = SPRITE_NONE;
         sShopData->itemSpriteIds[1] = SPRITE_NONE;
+        sShopData->monIconSpriteId = SPRITE_NONE;
+        sShopData->monIconSpecies = SPECIES_NONE;
         if (sMartInfo.martType == MART_TYPE_NORMAL)
             TryBuildDynamicShopItemList(&sMartInfo.itemList, &sMartInfo.itemCount);
         BuyMenuBuildListMenuTemplate();
@@ -643,9 +673,11 @@ static void BuyMenuBuildListMenuTemplate(void)
     sShopData->itemsShowed = gMultiuseListMenuTemplate.maxShowed;
 }
 
-static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, enum Item item, u8 *name)
+static void BuyMenuSetListEntry(struct ListMenuItem *menuItem, u16 item, u8 *name)
 {
-    if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
+    if (IsBattlePointMartPokemon(item))
+        StringCopy(name, GetSpeciesName(GetBattlePointMartPokemonSpecies(item)));
+    else if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
         CopyItemName(item, name);
     else
         StringCopy(name, gDecorations[item].name);
@@ -660,18 +692,30 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
     if (onInit != TRUE)
         PlaySE(SE_SELECT);
 
-    if (item != LIST_CANCEL)
-        BuyMenuAddItemIcon(item, sShopData->iconSlot);
+    if (item != LIST_CANCEL && IsBattlePointMartPokemon(item))
+    {
+        BuyMenuRemoveItemIcon(ITEM_LIST_END, 0);
+        BuyMenuRemoveItemIcon(ITEM_LIST_END, 1);
+        BuyMenuAddPokemonIcon(GetBattlePointMartPokemonSpecies(item));
+    }
     else
-        BuyMenuAddItemIcon(ITEM_LIST_END, sShopData->iconSlot);
+    {
+        BuyMenuRemovePokemonIcon();
+        if (item != LIST_CANCEL)
+            BuyMenuAddItemIcon(item, sShopData->iconSlot);
+        else
+            BuyMenuAddItemIcon(ITEM_LIST_END, sShopData->iconSlot);
 
-    BuyMenuRemoveItemIcon(item, sShopData->iconSlot ^ 1);
-    sShopData->iconSlot ^= 1;
+        BuyMenuRemoveItemIcon(item, sShopData->iconSlot ^ 1);
+        sShopData->iconSlot ^= 1;
+    }
     if (item != LIST_CANCEL)
     {
-        if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
+        if (IsBattlePointMartPokemon(item))
+            description = sText_BattlePointMartPokemonDescription;
+        else if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
             description = GetItemDescription(item);
-        else   
+        else
             description = gDecorations[item].description;
     }
     else
@@ -695,7 +739,7 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
             STR_CONV_MODE_LEFT_ALIGN,
             6);
 
-        if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
+        if (!IsBattlePointMartPokemon(itemId) && GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
         {
             StringCopy(gStringVar4, gText_SoldOut);
         }
@@ -780,6 +824,28 @@ static void BuyMenuRemoveItemIcon(enum Item item, u8 iconSlot)
     FreeSpritePaletteByTag(iconSlot + TAG_ITEM_ICON_BASE);
     DestroySprite(&gSprites[*spriteIdPtr]);
     *spriteIdPtr = SPRITE_NONE;
+}
+
+static void BuyMenuAddPokemonIcon(enum Species species)
+{
+    if (sShopData->monIconSpriteId != SPRITE_NONE && sShopData->monIconSpecies == species)
+        return;
+
+    BuyMenuRemovePokemonIcon();
+    LoadMonIconPalette(species);
+    sShopData->monIconSpriteId = CreateMonIconNoPersonality(species, SpriteCB_MonIcon, 20, 82, 1);
+    sShopData->monIconSpecies = species;
+}
+
+static void BuyMenuRemovePokemonIcon(void)
+{
+    if (sShopData->monIconSpriteId == SPRITE_NONE)
+        return;
+
+    FreeAndDestroyMonIconSprite(&gSprites[sShopData->monIconSpriteId]);
+    FreeMonIconPalette(sShopData->monIconSpecies);
+    sShopData->monIconSpriteId = SPRITE_NONE;
+    sShopData->monIconSpecies = SPECIES_NONE;
 }
 
 static void BuyMenuInitBgs(void)
@@ -1056,6 +1122,7 @@ static void Task_BuyMenu(u8 taskId)
     if (!gPaletteFade.active)
     {
         s32 itemId = ListMenu_ProcessInput(tListTaskId);
+        bool8 isPokemon;
         ListMenuGetScrollAndRow(tListTaskId, &sShopData->scrollOffset, &sShopData->selectedRow);
 
         switch (itemId)
@@ -1069,60 +1136,68 @@ static void Task_BuyMenu(u8 taskId)
         default:
             PlaySE(SE_SELECT);
             tItemId = itemId;
+            isPokemon = IsBattlePointMartPokemon(itemId);
             ClearWindowTilemap(WIN_ITEM_DESCRIPTION);
             BuyMenuRemoveScrollIndicatorArrows();
             BuyMenuPrintCursor(tListTaskId, COLORID_GRAY_CURSOR);
 
             sShopData->totalCost = BuyMenuGetItemPrice(itemId);
 
-            if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
-                BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
-                else if (
-                    (sMartInfo.martType == MART_TYPE_BATTLEPOINT && gSaveBlock2Ptr->frontier.battlePoints < sShopData->totalCost)
-                    ||
-                    (sMartInfo.martType != MART_TYPE_BATTLEPOINT && !IsEnoughMoney(&gSaveBlock1Ptr->money, sShopData->totalCost))
-                )
-                {
-                    if (sMartInfo.martType == MART_TYPE_BATTLEPOINT)
-                        BuyMenuDisplayMessage(taskId, sText_YouDontHaveEnoughBP, BuyMenuReturnToItemList);  
-                    else
-                        BuyMenuDisplayMessage(taskId, gText_YouDontHaveMoney, BuyMenuReturnToItemList);
-                }
-            else
+            if (!isPokemon && GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
             {
-                if (sMartInfo.martType == MART_TYPE_NORMAL)
+                BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
+            }
+            else if (sMartInfo.martType == MART_TYPE_BATTLEPOINT && gSaveBlock2Ptr->frontier.battlePoints < sShopData->totalCost)
+            {
+                BuyMenuDisplayMessage(taskId, sText_YouDontHaveEnoughBP, BuyMenuReturnToItemList);
+            }
+            else if (sMartInfo.martType != MART_TYPE_BATTLEPOINT && !IsEnoughMoney(&gSaveBlock1Ptr->money, sShopData->totalCost))
+            {
+                BuyMenuDisplayMessage(taskId, gText_YouDontHaveMoney, BuyMenuReturnToItemList);
+            }
+            else if (isPokemon)
+            {
+                StringCopy(gStringVar1, GetSpeciesName(GetBattlePointMartPokemonSpecies(itemId)));
+                ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
+                StringAppend(gStringVar2, gText_BP);
+                tItemCount = 1;
+                StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
+                BuyMenuDisplayMessage(taskId, gStringVar4, BuyMenuConfirmPurchase);
+            }
+            else if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
+            {
+                CopyItemName(itemId, gStringVar1);
+                if (GetItemImportance(itemId))
                 {
-                    CopyItemName(itemId, gStringVar1);
-                    if (GetItemImportance(itemId))
-                    {
-                        ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
-                        StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
-                        tItemCount = 1;
-                        sShopData->totalCost = BuyMenuGetItemPrice(tItemId) * tItemCount;
-                        BuyMenuDisplayMessage(taskId, gStringVar4, BuyMenuConfirmPurchase);
-                    }
-                    else if (GetItemPocket(itemId) == POCKET_TM_HM)
-                    {
-                        StringCopy(gStringVar2, GetMoveName(ItemIdToBattleMoveId(itemId)));
-                        BuyMenuDisplayMessage(taskId, gText_Var1CertainlyHowMany2, Task_BuyHowManyDialogueInit);
-                    }
-                    else
-                    {
-                        BuyMenuDisplayMessage(taskId, gText_Var1CertainlyHowMany, Task_BuyHowManyDialogueInit);
-                    }
+                    ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
+                    if (sMartInfo.martType == MART_TYPE_BATTLEPOINT)
+                        StringAppend(gStringVar2, gText_BP);
+                    StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
+                    tItemCount = 1;
+                    sShopData->totalCost = BuyMenuGetItemPrice(tItemId) * tItemCount;
+                    BuyMenuDisplayMessage(taskId, gStringVar4, BuyMenuConfirmPurchase);
+                }
+                else if (GetItemPocket(itemId) == POCKET_TM_HM)
+                {
+                    StringCopy(gStringVar2, GetMoveName(ItemIdToBattleMoveId(itemId)));
+                    BuyMenuDisplayMessage(taskId, gText_Var1CertainlyHowMany2, Task_BuyHowManyDialogueInit);
                 }
                 else
                 {
-                    StringCopy(gStringVar1, gDecorations[itemId].name);
-                    ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
-
-                    if (sMartInfo.martType == MART_TYPE_DECOR)
-                        StringExpandPlaceholders(gStringVar4, gText_Var1IsItThatllBeVar2);
-                    else // MART_TYPE_DECOR2
-                        StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
-
-                    BuyMenuDisplayMessage(taskId, gStringVar4, BuyMenuConfirmPurchase);
+                    BuyMenuDisplayMessage(taskId, gText_Var1CertainlyHowMany, Task_BuyHowManyDialogueInit);
                 }
+            }
+            else
+            {
+                StringCopy(gStringVar1, gDecorations[itemId].name);
+                ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, MAX_MONEY_DIGITS);
+
+                if (sMartInfo.martType == MART_TYPE_DECOR)
+                    StringExpandPlaceholders(gStringVar4, gText_Var1IsItThatllBeVar2);
+                else // MART_TYPE_DECOR2
+                    StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
+
+                BuyMenuDisplayMessage(taskId, gStringVar4, BuyMenuConfirmPurchase);
             }
             break;
         }
@@ -1213,7 +1288,23 @@ static void BuyMenuTryMakePurchase(u8 taskId)
 
     PutWindowTilemap(WIN_ITEM_LIST);
 
-    if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
+    if (IsBattlePointMartPokemon(tItemId))
+    {
+        enum Species species = GetBattlePointMartPokemonSpecies(tItemId);
+        if (IsPlayerPartyAndPokemonStorageFull())
+        {
+            BuyMenuDisplayMessage(taskId, gText_NoMoreRoomForThis, BuyMenuReturnToItemList);
+        }
+        else if (ScriptGiveMon(species, 50, ITEM_NONE) != MON_CANT_GIVE)
+        {
+            BuyMenuDisplayMessage(taskId, gText_HereYouGoThankYou, BuyMenuSubtractMoney);
+        }
+        else
+        {
+            BuyMenuDisplayMessage(taskId, gText_NoMoreRoomForThis, BuyMenuReturnToItemList);
+        }
+    }
+    else if (sMartInfo.martType == MART_TYPE_NORMAL || sMartInfo.martType == MART_TYPE_BATTLEPOINT)
     {
         if (AddBagItem(tItemId, tItemCount) == TRUE)
         {
@@ -1387,7 +1478,6 @@ static void Task_ExitBuyMenu(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        if (sMartInfo.martType != MART_TYPE_BATTLEPOINT)
         RemoveMoneyLabelObject();
         BuyMenuFreeMemory();
         SetMainCallback2(CB2_ReturnToField);
