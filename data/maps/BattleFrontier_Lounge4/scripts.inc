@@ -28,13 +28,17 @@ BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles:
 	.string "But even now, I never take a break\n"
 	.string "from plotting strategy and combos.$"
 
-
-	BattlePointMart_PUMON_EventScript::
+BattlePointMart_PUMON_EventScript::
     lock
     faceplayer
-    msgbox BattlePointMart_PUMON_welcome, MSGBOX_DEFAULT
+    msgbox BattlePointMart_PUMON_WelcomeText, MSGBOX_DEFAULT
     pokemartbp BattlePointMart_PUMON
     end
+
+BattlePointMart_PUMON_WelcomeText:
+    .string "Welcome! How can I help you?$"
+
+
 
     .align 2
 BattlePointMart_PUMON:
@@ -79,26 +83,17 @@ BattlePointMart_PUMON:
 	pokemartbpmon SPECIES_VOLBEAT, 1
     pokemartbplistend
 
-BattlePointMart_PUMON_welcome:
+BattlePointMart_NUMON_welcome:
     .string "Welcome! How can I help you?$"
 
 
-	BattlePointMart_PUMON_EventScript::
-    lock
-    faceplayer
-    msgbox BattlePointMart_PUMON_welcome, MSGBOX_DEFAULT
-    pokemartbp BattlePointMart_PUMON
-    end
-
-
-
-
-	BattlePointMart_NUMON_EventScript::
+BattlePointMart_NUMON_EventScript::
     lock
     faceplayer
     msgbox BattlePointMart_NUMON_welcome, MSGBOX_DEFAULT
     pokemartbp BattlePointMart_NUMON
     end
+
 
     .align 2
 BattlePointMart_NUMON:
@@ -130,23 +125,15 @@ BattlePointMart_NUMON:
 	pokemartbpmon SPECIES_PILOSWINE, 2
     pokemartbplistend
 
-BattlePointMart_NUMON_welcome:
+
+BattlePointMart_UUMON_Welcome:
     .string "Welcome! How can I help you?$"
 
 
-	BattlePointMart_NUMON_EventScript::
+BattlePointMart_UUMON_EventScript::
     lock
     faceplayer
-    msgbox BattlePointMart_NUMON_welcome, MSGBOX_DEFAULT
-    pokemartbp BattlePointMart_NUMON
-    end
-
-
-
-	BattlePointMart_UUMON_EventScript::
-    lock
-    faceplayer
-    msgbox BattlePointMart_UUMON_welcome, MSGBOX_DEFAULT
+    msgbox BattlePointMart_UUMON_Welcome, MSGBOX_DEFAULT
     pokemartbp BattlePointMart_UUMON
     end
 
@@ -190,13 +177,5 @@ BattlePointMart_UUMON:
 	pokemartbpmon SPECIES_WALREIN, 3
     pokemartbplistend
 
-BattlePointMart_UUMON_welcome:
-    .string "Welcome! How can I help you?$"
 
 
-	BattlePointMart_UUMON_EventScript::
-    lock
-    faceplayer
-    msgbox BattlePointMart_UUMON_welcome, MSGBOX_DEFAULT
-    pokemartbp BattlePointMart_UUMON
-    end

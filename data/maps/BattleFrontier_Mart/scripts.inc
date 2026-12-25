@@ -6,7 +6,7 @@ BattleFrontier_Mart_EventScript_Clerk::
 	faceplayer
 	message gText_HowMayIServeYou
 	waitmessage
-	pokemart BattleFrontier_Mart_Pokemart
+	pokemartbp BattleFrontier_Mart_PokemartBP_Items
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -27,6 +27,30 @@ BattleFrontier_Mart_Pokemart:
 	.2byte ITEM_CARBOS
 	.2byte ITEM_HP_UP
 	pokemartlistend
+
+BattleFrontier_Mart_PokemartBP_Items:
+	.2byte ITEM_RARE_CANDY, 1
+	.2byte ITEM_ABILITY_CAPSULE, 1
+	.2byte ITEM_BOTTLE_CAP, 5
+	.2byte ITEM_SILK_SCARF, 1
+	.2byte ITEM_CHARCOAL, 1
+	.2byte ITEM_MYSTIC_WATER, 1
+	.2byte ITEM_MIRACLE_SEED, 1
+	.2byte ITEM_SILVER_POWDER, 1
+	.2byte ITEM_MAGNET, 1
+	.2byte ITEM_NEVER_MELT_ICE, 1
+	.2byte ITEM_BLACK_BELT, 1
+	.2byte ITEM_POISON_BARB, 1
+	.2byte ITEM_SOFT_SAND, 1
+	.2byte ITEM_HARD_STONE, 1
+	.2byte ITEM_SHARP_BEAK, 1
+	.2byte ITEM_TWISTED_SPOON, 1
+	.2byte ITEM_SPELL_TAG, 1
+	.2byte ITEM_BLACK_GLASSES, 1
+	.2byte ITEM_DRAGON_FANG, 1
+	.2byte ITEM_METAL_COAT, 1
+    pokemartbplistend
+
 
 BattleFrontier_Mart_EventScript_OldMan::
 	msgbox BattleFrontier_Mart_Text_ChaperonGrandson, MSGBOX_NPC

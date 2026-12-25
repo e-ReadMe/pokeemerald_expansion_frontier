@@ -548,3 +548,4 @@ BattleFrontier_OutsideWest_Text_BerryIntroWoman2:
 	.string "If you want to trade berries, go to the\n"
 	.string "lounge between the BATTLE PYRAMID and\l"
 	.string "the BATTLE PALACE.$"
+

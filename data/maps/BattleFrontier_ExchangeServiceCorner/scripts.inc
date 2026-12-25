@@ -575,4 +575,141 @@ BattlePointMart_Items:
 BattlePointMart_Text_Welcome:
     .string "Welcome! How can I help you?$"
 
+BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP1::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	pokemartbp BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP_Items1
+	end
+
+    .align 2
+BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP_Items1:
+	.2byte ITEM_TM_HIDDEN_POWER, 3
+	.2byte ITEM_TM_SECRET_POWER, 1
+	.2byte ITEM_TM_FACADE, 3
+	.2byte ITEM_TM_RETURN, 1
+	.2byte ITEM_TM_FRUSTRATION, 1
+	.2byte ITEM_TM_HYPER_BEAM, 2
+	.2byte ITEM_TM_WATER_PULSE, 1
+	.2byte ITEM_TM_BULLET_SEED, 2
+	.2byte ITEM_TM_GIGA_DRAIN, 3
+	.2byte ITEM_TM_SOLAR_BEAM, 4
+	.2byte ITEM_TM_FLAMETHROWER, 2
+	.2byte ITEM_TM_OVERHEAT, 3
+	.2byte ITEM_TM_FIRE_BLAST, 4
+	.2byte ITEM_TM_ICE_BEAM, 2
+	.2byte ITEM_TM_BLIZZARD, 3
+	.2byte ITEM_TM_SHOCK_WAVE, 1
+	.2byte ITEM_TM_THUNDERBOLT, 2
+	.2byte ITEM_TM_THUNDER, 3
+	.2byte ITEM_TM_DIG, 1
+	.2byte ITEM_TM_EARTHQUAKE, 4
+	.2byte ITEM_TM_ROCK_TOMB, 1
+	.2byte ITEM_TM_PSYCHIC, 3
+	.2byte ITEM_TM_SHADOW_BALL, 3
+	.2byte ITEM_TM_THIEF, 1
+	.2byte ITEM_TM_BRICK_BREAK, 2
+	.2byte ITEM_TM_FOCUS_PUNCH, 3
+	.2byte ITEM_TM_IRON_TAIL, 2
+	.2byte ITEM_TM_STEEL_WING, 2
+	.2byte ITEM_TM_SLUDGE_BOMB, 2
+	.2byte ITEM_TM_AERIAL_ACE, 1
+	.2byte ITEM_TM_DRAGON_CLAW, 2
+	pokemartbplistend
+
+BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP2::
+	lock
+	faceplayer
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_Tms, MSGBOX_DEFAULT
+	waitmovement 0
+	pokemartbp BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP_Items2
+	end
+
+    .align 2
+BattleFrontier_ExchangeServiceCorner_EventScript_TMsforBP_Items2:
+	.2byte ITEM_TM_DOUBLE_TEAM, 1
+	.2byte ITEM_TM_CALM_MIND, 2
+	.2byte ITEM_TM_BULK_UP, 2
+	.2byte ITEM_TM_SNATCH, 1
+	.2byte ITEM_TM_SAFEGUARD, 1
+	.2byte ITEM_TM_ATTRACT, 1
+	.2byte ITEM_TM_TOXIC, 3
+	.2byte ITEM_TM_TAUNT, 2
+	.2byte ITEM_TM_TORMENT, 1
+	.2byte ITEM_TM_SKILL_SWAP, 1
+	.2byte ITEM_TM_ROAR, 1
+	.2byte ITEM_TM_HAIL, 2
+	.2byte ITEM_TM_SANDSTORM, 2
+	.2byte ITEM_TM_RAIN_DANCE, 2
+	.2byte ITEM_TM_SUNNY_DAY, 2
+	.2byte ITEM_TM_LIGHT_SCREEN, 3
+	.2byte ITEM_TM_REFLECT, 3
+	.2byte ITEM_TM_PROTECT, 3
+	.2byte ITEM_TM_REST, 3
+	pokemartbplistend
+
+BattleFrontier_ExchangeServiceCorner_Text_Tms:
+	.string "Hello, this is the TM\n"
+	.string "EXCHANGE SERVICE CORNER.\p"
+	.string "Please choose a prize from this list.$"
+
+BattleFrontier_ExchangeServiceCorner_EventScript_VitaminsforBP::
+	lock
+	faceplayer
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_Vitamins, MSGBOX_DEFAULT
+	waitmovement 0
+	pokemartbp BattleFrontier_ExchangeServiceCorner_EventScript_VitaminsforBP_Items
+	end
+
+    .align 2
+BattleFrontier_ExchangeServiceCorner_EventScript_VitaminsforBP_Items:
+    .2byte ITEM_PROTEIN, 2
+    .2byte ITEM_IRON, 2
+    .2byte ITEM_CALCIUM, 2
+    .2byte ITEM_CARBOS, 2
+    .2byte ITEM_ZINC, 2
+    .2byte ITEM_HP_UP, 2
+    .2byte ITEM_PP_UP, 1
+    .2byte ITEM_HEALTH_FEATHER, 1
+	.2byte ITEM_MUSCLE_FEATHER, 1
+	.2byte ITEM_RESIST_FEATHER, 1
+	.2byte ITEM_GENIUS_FEATHER, 1
+	.2byte ITEM_CLEVER_FEATHER, 1
+	.2byte ITEM_SWIFT_FEATHER, 1
+	pokemartbplistend
+
+BattleFrontier_ExchangeServiceCorner_Text_Vitamins:
+	.string "Hello, this is the Vitamin\n"
+	.string "EXCHANGE SERVICE CORNER.\p"
+	.string "Please choose a prize from this list.$"
+
+BattleFrontier_ExchangeServiceCorner_EventScript_HeldItemsforBP::
+	lock
+	faceplayer
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_HeldItems, MSGBOX_DEFAULT
+	waitmovement 0
+	pokemartbp BattleFrontier_ExchangeServiceCorner_EventScript_HeldItemsforBP_Items
+	end
+
+    .align 2
+BattleFrontier_ExchangeServiceCorner_EventScript_HeldItemsforBP_Items:
+    .2byte ITEM_BRIGHT_POWDER, 1
+	.2byte ITEM_WHITE_HERB, 1
+	.2byte ITEM_MENTAL_HERB, 1
+	.2byte ITEM_QUICK_CLAW, 1
+	.2byte ITEM_CHOICE_BAND, 1
+	.2byte ITEM_FOCUS_BAND, 1
+	.2byte ITEM_SCOPE_LENS, 1
+	.2byte ITEM_LEFTOVERS, 1
+	.2byte ITEM_SHELL_BELL, 1
+	.2byte ITEM_KINGS_ROCK, 1
+	.2byte ITEM_SMOKE_BALL, 1
+	.2byte ITEM_THICK_CLUB, 1
+	.2byte ITEM_STICK, 1
+	pokemartbplistend
+
+BattleFrontier_ExchangeServiceCorner_Text_HeldItems:
+	.string "Hello, this is the Held item\n"
+	.string "EXCHANGE SERVICE CORNER.\p"
+	.string "Please choose a prize from this list.$"
 
