@@ -799,8 +799,8 @@ static const u8 *const sHallFacilityToRecordsText[] =
 // Trainers are scaled by difficulty, so higher trainer IDs have better teams
 static const u16 sFrontierTrainerIdRanges[][2] =
 {
-    {FRONTIER_TRAINER_ROXANNE,   FRONTIER_TRAINER_LAMAR},   //   0 -  99
-    {FRONTIER_TRAINER_ROXANNE,  FRONTIER_TRAINER_LAMAR},  //  80 - 119
+    {FRONTIER_TRAINER_ROXANNE, FRONTIER_TRAINER_GRETEL},   //   0 -  99
+    {FRONTIER_TRAINER_TREVIN,  FRONTIER_TRAINER_CHLOE},  //  80 - 119
     {FRONTIER_TRAINER_ERIK,    FRONTIER_TRAINER_SOFIA},  // 100 - 139
     {FRONTIER_TRAINER_NORTON,  FRONTIER_TRAINER_JAZLYN}, // 120 - 159
     {FRONTIER_TRAINER_BRADEN,  FRONTIER_TRAINER_ALISON}, // 140 - 179

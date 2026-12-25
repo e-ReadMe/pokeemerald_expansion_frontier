@@ -104,8 +104,10 @@ static const struct MenuAction MultichoiceList_ChallengeInfo[] =
 
 static const struct MenuAction MultichoiceList_LevelMode[] =
 {
-    {gText_Lv50},
-    {gText_OpenLevel},
+    {COMPOUND_STRING("UBERS")},
+    {COMPOUND_STRING("OU")},
+    {COMPOUND_STRING("UU")},
+    {COMPOUND_STRING("NU")},
     {gText_Exit},
 };
 

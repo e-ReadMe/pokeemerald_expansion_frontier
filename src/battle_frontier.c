@@ -224,6 +224,9 @@ void PickRandomFacilityMons(struct FacilityMonGenerator *generator, u16 trainerI
 
         bool32 isMonValid = TRUE;
         enum Species pairSpecies = SPECIES_NONE;
+        if (generator->facility == FRONTIER_FACILITY_TOWER
+            && !IsBattleTowerSpeciesAllowed(generator->facilityMonList[monId].species, gSaveBlock2Ptr->frontier.towerLvlMode))
+            isMonValid = FALSE;
         for (u32 j = 0; j < i; j++)
         {
             if (generator->facilityMonList[dest[j]].species == generator->facilityMonList[monId].species)
@@ -262,7 +265,8 @@ void PickRandomFacilityMons(struct FacilityMonGenerator *generator, u16 trainerI
         }
         else
         {
-            if (generator->lvlMode == FRONTIER_MAX_LEVEL_50 && monId > FRONTIER_MONS_HIGH_TIER)
+            if (generator->facility != FRONTIER_FACILITY_TOWER
+                && generator->lvlMode == FRONTIER_MAX_LEVEL_50 && monId > FRONTIER_MONS_HIGH_TIER)
                 isMonValid = FALSE;
         }
         if (isMonValid)
@@ -327,6 +331,8 @@ static void FillTrainerParty(u16 trainerId, enum BattleTrainer trainer, u8 monCo
     }
     else if (trainerId == TRAINER_EREADER)
     {
+        if (generator.facility == FRONTIER_FACILITY_TOWER)
+            return;
     #if FREE_BATTLE_TOWER_E_READER == FALSE
         for (i = 0; i < FRONTIER_PARTY_SIZE; i++)
             CreateBattleTowerMon(&gParties[trainer][i], &gSaveBlock2Ptr->frontier.ereaderTrainer.party[i]);
@@ -343,6 +349,8 @@ static void FillTrainerParty(u16 trainerId, enum BattleTrainer trainer, u8 monCo
     }
     else if (trainerId < TRAINER_RECORD_MIXING_APPRENTICE)
     {
+        if (generator.facility == FRONTIER_FACILITY_TOWER)
+            return;
         // Record mixed player.
         for (j = 0, i = 0; i < monCount; j++, i++)
         {
@@ -356,6 +364,8 @@ static void FillTrainerParty(u16 trainerId, enum BattleTrainer trainer, u8 monCo
     }
     else
     {
+        if (generator.facility == FRONTIER_FACILITY_TOWER)
+            return;
         // Apprentice.
         for (i = 0; i < FRONTIER_PARTY_SIZE; i++)
             CreateApprenticeMon(&gParties[trainer][i], &gSaveBlock2Ptr->apprentices[trainerId - TRAINER_RECORD_MIXING_APPRENTICE], i);
