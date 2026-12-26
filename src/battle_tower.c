@@ -808,6 +808,27 @@ static const u16 sRecordTrainerSpeechLost[] =
     EC_WORD_TOO, EC_WORD_BAD, EC_WORD_ELLIPSIS, EC_WORD_WE, EC_WORD_LOST, EC_WORD_ELLIPSIS
 };
 
+// The old save structure has four battle-mode rows and two level-mode columns.
+// The Battle Tower now uses those eight existing slots for Singles/Doubles x four tiers.
+u8 GetBattleTowerRecordBattleMode(u8 battleMode, u8 tier)
+{
+    if (battleMode > FRONTIER_MODE_DOUBLES || tier >= BATTLE_TOWER_TIER_COUNT)
+        return 0;
+    return battleMode * 2 + (tier / 2);
+}
+
+u8 GetBattleTowerRecordLevelMode(u8 tier)
+{
+    return tier % 2;
+}
+
+u32 GetBattleTowerWinStreakActiveFlag(u8 tier, u8 battleMode)
+{
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(battleMode, tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
+    return sWinStreakFlags[recordBattleMode][recordLevelMode];
+}
+
 // code
 void CallBattleTowerFunc(void)
 {
@@ -816,16 +837,17 @@ void CallBattleTowerFunc(void)
 
 static void InitTowerChallenge(void)
 {
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u32 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(VarGet(VAR_FRONTIER_BATTLE_MODE), tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
 
     gSaveBlock2Ptr->frontier.challengeStatus = CHALLENGE_STATUS_SAVING;
     gSaveBlock2Ptr->frontier.curChallengeBattleNum = 0;
     gSaveBlock2Ptr->frontier.challengePaused = FALSE;
     gSaveBlock2Ptr->frontier.disableRecordBattle = FALSE;
     ResetFrontierTrainerIds();
-    if (!(gSaveBlock2Ptr->frontier.winStreakActiveFlags & sWinStreakFlags[battleMode][lvlMode]))
-        gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] = 0;
+    if (!(gSaveBlock2Ptr->frontier.winStreakActiveFlags & sWinStreakFlags[recordBattleMode][recordLevelMode]))
+        gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode] = 0;
 
     ValidateBattleTowerRecordChecksums();
     SetDynamicWarp(0, gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum, WARP_ID_NONE);
@@ -834,45 +856,47 @@ static void InitTowerChallenge(void)
 
 static void GetTowerData(void)
 {
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u32 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(VarGet(VAR_FRONTIER_BATTLE_MODE), tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
 
     switch (gSpecialVar_0x8005)
     {
     case 0:
         break;
     case TOWER_DATA_WIN_STREAK:
-        gSpecialVar_Result = GetCurrentBattleTowerWinStreak(lvlMode, battleMode);
+        gSpecialVar_Result = GetCurrentBattleTowerWinStreak(tier, VarGet(VAR_FRONTIER_BATTLE_MODE));
         break;
     case TOWER_DATA_WIN_STREAK_ACTIVE:
-        gSpecialVar_Result = ((gSaveBlock2Ptr->frontier.winStreakActiveFlags & sWinStreakFlags[battleMode][lvlMode]) != 0);
+        gSpecialVar_Result = ((gSaveBlock2Ptr->frontier.winStreakActiveFlags & sWinStreakFlags[recordBattleMode][recordLevelMode]) != 0);
         break;
     case TOWER_DATA_LVL_MODE:
-        gSaveBlock2Ptr->frontier.towerLvlMode = gSaveBlock2Ptr->frontier.lvlMode;
+        gSaveBlock2Ptr->frontier.towerLvlMode = tier;
         break;
     }
 }
 
 static void SetTowerData(void)
 {
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u32 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(VarGet(VAR_FRONTIER_BATTLE_MODE), tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
 
     switch (gSpecialVar_0x8005)
     {
     case 0:
         break;
     case TOWER_DATA_WIN_STREAK:
-        gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] = gSpecialVar_0x8006;
+        gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode] = gSpecialVar_0x8006;
         break;
     case TOWER_DATA_WIN_STREAK_ACTIVE:
         if (gSpecialVar_0x8006)
-            gSaveBlock2Ptr->frontier.winStreakActiveFlags |= sWinStreakFlags[battleMode][lvlMode];
+            gSaveBlock2Ptr->frontier.winStreakActiveFlags |= sWinStreakFlags[recordBattleMode][recordLevelMode];
         else
-            gSaveBlock2Ptr->frontier.winStreakActiveFlags &= sWinStreakMasks[battleMode][lvlMode];
+            gSaveBlock2Ptr->frontier.winStreakActiveFlags &= sWinStreakMasks[recordBattleMode][recordLevelMode];
         break;
     case TOWER_DATA_LVL_MODE:
-        gSaveBlock2Ptr->frontier.towerLvlMode = gSaveBlock2Ptr->frontier.lvlMode;
+        gSaveBlock2Ptr->frontier.towerLvlMode = tier;
         break;
     }
 }
@@ -895,70 +919,9 @@ static void SetTowerBattleWon(void)
 
 static bool8 ChooseSpecialBattleTowerTrainer(void)
 {
-    s32 i, j, validMons;
-    s32 trainerIds[9];
-    s32 idsCount = 0;
-    s32 winStreak = 0;
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u8 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
-
-    if (VarGet(VAR_FRONTIER_FACILITY) != FRONTIER_FACILITY_TOWER)
-        return FALSE;
-
-    winStreak = GetCurrentBattleTowerWinStreak(lvlMode, battleMode);
-    for (i = 0; i < BATTLE_TOWER_RECORD_COUNT; i++)
-    {
-        u32 *record = (u32 *)(&gSaveBlock2Ptr->frontier.towerRecords[i]);
-        u32 recordHasData = 0;
-        u32 checksum = 0;
-        for (j = 0; j < (sizeof(struct EmeraldBattleTowerRecord) - 4) / 4; j++) // - 4, because of the last field being the checksum itself.
-        {
-            recordHasData |= record[j];
-            checksum += record[j];
-        }
-        validMons = 0;
-        for (j = 0; j < MAX_FRONTIER_PARTY_SIZE; j++)
-        {
-            if (gSaveBlock2Ptr->frontier.towerRecords[i].party[j].species != SPECIES_NONE
-                && gSaveBlock2Ptr->frontier.towerRecords[i].party[j].level <= GetFrontierEnemyMonLevel(lvlMode))
-                validMons++;
-        }
-
-        if (validMons >= sBattleTowerPartySizes2[battleMode]
-            && gSaveBlock2Ptr->frontier.towerRecords[i].winStreak == winStreak
-            && gSaveBlock2Ptr->frontier.towerRecords[i].lvlMode == lvlMode
-            && recordHasData
-            && gSaveBlock2Ptr->frontier.towerRecords[i].checksum == checksum)
-        {
-            trainerIds[idsCount] = i + TRAINER_RECORD_MIXING_FRIEND;
-            idsCount++;
-        }
-    }
-
-    if (battleMode == FRONTIER_MODE_SINGLES)
-    {
-        ValidateApprenticesChecksums();
-        for (i = 0; i < APPRENTICE_COUNT; i++)
-        {
-            if (gSaveBlock2Ptr->apprentices[i].lvlMode != 0
-                && sApprenticeChallengeThreshold[gSaveBlock2Ptr->apprentices[i].numQuestions] == winStreak
-                && gSaveBlock2Ptr->apprentices[i].lvlMode - 1 == lvlMode)
-            {
-                trainerIds[idsCount] = i + TRAINER_RECORD_MIXING_APPRENTICE;
-                idsCount++;
-            }
-        }
-    }
-
-    if (idsCount != 0)
-    {
-        TRAINER_BATTLE_PARAM.opponentA = trainerIds[Random() % idsCount];
-        return TRUE;
-    }
-    else
-    {
-        return FALSE;
-    }
+    // Record-mixed trainers and apprentices are retired by the tier-based Tower.
+    // Frontier Brain selection is handled separately by the Frontier Brain logic.
+    return FALSE;
 }
 
 static void SetNextTowerOpponent(void)
@@ -1135,24 +1098,24 @@ static void GetOpponentIntroSpeech(void)
 
 static void SaveCurrentWinStreak(void)
 {
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u8 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
-    u16 winStreak = GetCurrentBattleTowerWinStreak(lvlMode, battleMode);
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(VarGet(VAR_FRONTIER_BATTLE_MODE), tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
+    u16 winStreak = GetCurrentBattleTowerWinStreak(tier, VarGet(VAR_FRONTIER_BATTLE_MODE));
 
-    if (gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] < winStreak)
-        gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] = winStreak;
+    if (gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode] < winStreak)
+        gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode] = winStreak;
 }
 
 static void SaveBattleTowerRecord(void)
 {
     s32 i;
-    enum FrontierLevelMode lvlMode;
-    u8 battleMode, class;
+    u8 tier;
+    u8 class;
     struct EmeraldBattleTowerRecord *playerRecord = &gSaveBlock2Ptr->frontier.towerPlayer;
 
     ClearBattleTowerRecord(playerRecord);
-    lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
+    tier = gSaveBlock2Ptr->frontier.towerLvlMode;
     if (gSaveBlock2Ptr->playerGender != MALE)
     {
         class = gTowerFemaleFacilityClasses[(gSaveBlock2Ptr->playerTrainerId[0] +
@@ -1167,11 +1130,11 @@ static void SaveBattleTowerRecord(void)
                                      gSaveBlock2Ptr->playerTrainerId[2] +
                                      gSaveBlock2Ptr->playerTrainerId[3]) % ARRAY_COUNT(gTowerMaleFacilityClasses)].class;
     }
-    playerRecord->lvlMode = lvlMode;
+    playerRecord->lvlMode = tier;
     playerRecord->facilityClass = class;
     CopyTrainerId(playerRecord->trainerId, gSaveBlock2Ptr->playerTrainerId);
     StringCopy_PlayerName(playerRecord->name, gSaveBlock2Ptr->playerName);
-    playerRecord->winStreak = GetCurrentBattleTowerWinStreak(lvlMode, battleMode);
+    playerRecord->winStreak = GetCurrentBattleTowerWinStreak(tier, VarGet(VAR_FRONTIER_BATTLE_MODE));
 
     for (i = 0; i < EASY_CHAT_BATTLE_WORDS_COUNT; i++)
     {
@@ -1193,9 +1156,10 @@ static void SaveBattleTowerRecord(void)
 
 static void SaveTowerChallenge(void)
 {
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
-    u16 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
-    s32 challengeNum = (signed)(gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode] / FRONTIER_STAGES_PER_CHALLENGE);
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(VarGet(VAR_FRONTIER_BATTLE_MODE), tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
+    s32 challengeNum = (signed)(gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode] / FRONTIER_STAGES_PER_CHALLENGE);
 
     if (gSpecialVar_0x8005 == 0 && (challengeNum > 1 || gSaveBlock2Ptr->frontier.curChallengeBattleNum != 0))
         SaveBattleTowerRecord();
@@ -1738,9 +1702,11 @@ static void ClearBattleTowerRecord(struct EmeraldBattleTowerRecord *record)
         ((u32 *)record)[i] = 0;
 }
 
-u16 GetCurrentBattleTowerWinStreak(enum FrontierLevelMode lvlMode, u8 battleMode)
+u16 GetCurrentBattleTowerWinStreak(u8 tier, u8 battleMode)
 {
-    u16 winStreak = gSaveBlock2Ptr->frontier.towerWinStreaks[battleMode][lvlMode];
+    u8 recordBattleMode = GetBattleTowerRecordBattleMode(battleMode, tier);
+    u8 recordLevelMode = GetBattleTowerRecordLevelMode(tier);
+    u16 winStreak = gSaveBlock2Ptr->frontier.towerWinStreaks[recordBattleMode][recordLevelMode];
 
     if (winStreak > MAX_STREAK)
         return MAX_STREAK;
@@ -1775,18 +1741,15 @@ static void AwardBattleTowerRibbons(void)
     struct RibbonCounter ribbons[3]; // BUG: 4 Pokémon can receive ribbons in a double battle mode.
 #endif
     u8 ribbonType = 0;
-    enum FrontierLevelMode lvlMode = gSaveBlock2Ptr->frontier.lvlMode;
+    u8 tier = gSaveBlock2Ptr->frontier.towerLvlMode;
     u8 battleMode = VarGet(VAR_FRONTIER_BATTLE_MODE);
     u8 monCount = GetMonCountForBattleMode(battleMode);
 
-    if (lvlMode != FRONTIER_LVL_50)
-        ribbonType = MON_DATA_VICTORY_RIBBON;
-    else
-        ribbonType = MON_DATA_WINNING_RIBBON;
+    ribbonType = MON_DATA_VICTORY_RIBBON;
 
     gSpecialVar_Result = FALSE;
 
-    if (GetCurrentBattleTowerWinStreak(lvlMode, battleMode) > 55)
+    if (GetCurrentBattleTowerWinStreak(tier, battleMode) > 55)
     {
         for (i = 0; i < monCount; i++)
         {
@@ -2029,6 +1992,8 @@ struct FacilityMonGenerator GetFacilityMonGenerator(u16 trainerId)
     }
 
     u32 partyLevel = GetHighestLevelInPlayerParty();
+    if (generator.facility == FRONTIER_FACILITY_TOWER)
+        partyLevel = 100;
     if (generator.lvlMode == FRONTIER_LVL_TENT)
     {
         if (generator.facility == FRONTIER_FACILITY_FACTORY)
@@ -2058,9 +2023,9 @@ struct FacilityMonGenerator GetFacilityMonGenerator(u16 trainerId)
     {
         generator.frontierTrainerList = gBattleFrontierTrainers;
         generator.facilityMonList = gBattleFrontierMons;
-        if (generator.lvlMode == FRONTIER_LVL_50)
+        if (generator.facility != FRONTIER_FACILITY_TOWER && generator.lvlMode == FRONTIER_LVL_50)
             partyLevel = FRONTIER_MAX_LEVEL_50;
-        if (generator.lvlMode == FRONTIER_LVL_OPEN)
+        if (generator.facility != FRONTIER_FACILITY_TOWER && generator.lvlMode == FRONTIER_LVL_OPEN)
         {
             if (generator.facility == FRONTIER_FACILITY_FACTORY)
                 partyLevel = FRONTIER_MAX_LEVEL_OPEN;

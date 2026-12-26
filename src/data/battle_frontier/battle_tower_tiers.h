@@ -1,0 +1,222 @@
+#ifndef GUARD_BATTLE_TOWER_TIERS_H
+#define GUARD_BATTLE_TOWER_TIERS_H
+
+enum BattleTowerTier
+{
+    BATTLE_TOWER_TIER_UBERS,
+    BATTLE_TOWER_TIER_OU,
+    BATTLE_TOWER_TIER_UU,
+    BATTLE_TOWER_TIER_NU,
+    BATTLE_TOWER_TIER_COUNT,
+};
+
+static inline u8 GetBattleTowerSpeciesTier(enum Species species)
+{
+    switch (species)
+    {
+    // UBERS
+    case SPECIES_DEOXYS_NORMAL:
+    case SPECIES_DEOXYS_ATTACK:
+    case SPECIES_DEOXYS_DEFENSE:
+    case SPECIES_DEOXYS_SPEED:
+    case SPECIES_GROUDON:
+    case SPECIES_HO_OH:
+    case SPECIES_KYOGRE:
+    case SPECIES_LATIAS:
+    case SPECIES_LATIOS:
+    case SPECIES_LUGIA:
+    case SPECIES_MEW:
+    case SPECIES_MEWTWO:
+    case SPECIES_RAYQUAZA:
+        return BATTLE_TOWER_TIER_UBERS;
+    // OU
+    case SPECIES_AERODACTYL:
+    case SPECIES_BLISSEY:
+    case SPECIES_BRELOOM:
+    case SPECIES_CELEBI:
+    case SPECIES_CHARIZARD:
+    case SPECIES_CLAYDOL:
+    case SPECIES_CLOYSTER:
+    case SPECIES_DUGTRIO:
+    case SPECIES_FLYGON:
+    case SPECIES_FORRETRESS:
+    case SPECIES_GENGAR:
+    case SPECIES_GYARADOS:
+    case SPECIES_HERACROSS:
+    case SPECIES_JIRACHI:
+    case SPECIES_JOLTEON:
+    case SPECIES_MAGNETON:
+    case SPECIES_MEDICHAM:
+    case SPECIES_METAGROSS:
+    case SPECIES_MILOTIC:
+    case SPECIES_MOLTRES:
+    case SPECIES_RAIKOU:
+    case SPECIES_REGISTEEL:
+    case SPECIES_SALAMENCE:
+    case SPECIES_SKARMORY:
+    case SPECIES_SNORLAX:
+    case SPECIES_STARMIE:
+    case SPECIES_SUICUNE:
+    case SPECIES_SWAMPERT:
+    case SPECIES_TYRANITAR:
+    case SPECIES_PORYGON2:
+    case SPECIES_REGICE:
+    case SPECIES_ALAKAZAM:
+    case SPECIES_ARMALDO:
+    case SPECIES_ARTICUNO:
+    case SPECIES_BLAZIKEN:
+    case SPECIES_CROBAT:
+    case SPECIES_DODRIO:
+    case SPECIES_DONPHAN:
+    case SPECIES_DRAGONITE:
+    case SPECIES_DUSCLOPS:
+    case SPECIES_ENTEI:
+    case SPECIES_ESPEON:
+    case SPECIES_EXEGGUTOR:
+    case SPECIES_GARDEVOIR:
+    case SPECIES_HARIYAMA:
+    case SPECIES_HOUNDOOM:
+    case SPECIES_JYNX:
+    case SPECIES_KINGDRA:
+    case SPECIES_LINOONE:
+    case SPECIES_LUDICOLO:
+    case SPECIES_MACHAMP:
+    case SPECIES_MAROWAK:
+    case SPECIES_MILTANK:
+    case SPECIES_REGIROCK:
+    case SPECIES_RHYDON:
+    case SPECIES_SCEPTILE:
+    case SPECIES_SCIZOR:
+    case SPECIES_SLAKING:
+    case SPECIES_SLOWBRO:
+    case SPECIES_SMEARGLE:
+    case SPECIES_STEELIX:
+    case SPECIES_SWELLOW:
+    case SPECIES_TAUROS:
+    case SPECIES_TYPHLOSION:
+    case SPECIES_UMBREON:
+    case SPECIES_URSARING:
+    case SPECIES_VAPOREON:
+    case SPECIES_VENUSAUR:
+    case SPECIES_WEEZING:
+    case SPECIES_ZANGOOSE:
+    case SPECIES_WOBBUFFET:
+        return BATTLE_TOWER_TIER_OU;
+    // UU
+    case SPECIES_ALTARIA:
+    case SPECIES_AMPHAROS:
+    case SPECIES_ARCANINE:
+    case SPECIES_BLASTOISE:
+    case SPECIES_CRADILY:
+    case SPECIES_ELECTABUZZ:
+    case SPECIES_ELECTRODE:
+    case SPECIES_FERALIGATR:
+    case SPECIES_GIRAFARIG:
+    case SPECIES_GLIGAR:
+    case SPECIES_GOLDUCK:
+    case SPECIES_GOLEM:
+    case SPECIES_GOREBYSS:
+    case SPECIES_GRANBULL:
+    case SPECIES_GRUMPIG:
+    case SPECIES_HITMONLEE:
+    case SPECIES_HITMONTOP:
+    case SPECIES_KANGASKHAN:
+    case SPECIES_LANTURN:
+    case SPECIES_LAPRAS:
+    case SPECIES_LUNATONE:
+    case SPECIES_MISDREAVUS:
+    case SPECIES_MUK:
+    case SPECIES_NIDOKING:
+    case SPECIES_NIDOQUEEN:
+    case SPECIES_OMASTAR:
+    case SPECIES_PINSIR:
+    case SPECIES_QUAGSIRE:
+    case SPECIES_QWILFISH:
+    case SPECIES_SANDSLASH:
+    case SPECIES_SLOWKING:
+    case SPECIES_SOLROCK:
+    case SPECIES_TENTACRUEL:
+    case SPECIES_VILEPLUME:
+    case SPECIES_WALREIN:
+        return BATTLE_TOWER_TIER_UU;
+    // NU
+    case SPECIES_ARBOK:
+    case SPECIES_FURRET:
+    case SPECIES_KINGLER:
+    case SPECIES_LICKITUNG:
+    case SPECIES_MAWILE:
+    case SPECIES_MIGHTYENA:
+    case SPECIES_MINUN:
+    case SPECIES_SEVIPER:
+    case SPECIES_SHUCKLE:
+    case SPECIES_SWALOT:
+    case SPECIES_TANGELA:
+    case SPECIES_TOGETIC:
+    case SPECIES_WIGGLYTUFF:
+    case SPECIES_YANMA:
+    case SPECIES_AIPOM:
+    case SPECIES_ARIADOS:
+    case SPECIES_BEAUTIFLY:
+    case SPECIES_BEEDRILL:
+    case SPECIES_BUTTERFREE:
+    case SPECIES_CASTFORM:
+    case SPECIES_CORSOLA:
+    case SPECIES_DELCATTY:
+    case SPECIES_DELIBIRD:
+    case SPECIES_DUSTOX:
+    case SPECIES_FARFETCHD:
+    case SPECIES_ILLUMISE:
+    case SPECIES_LEDIAN:
+    case SPECIES_LUVDISC:
+    case SPECIES_MAGCARGO:
+    case SPECIES_MASQUERAIN:
+    case SPECIES_NOCTOWL:
+    case SPECIES_NOSEPASS:
+    case SPECIES_PARASECT:
+    case SPECIES_SEAKING:
+    case SPECIES_SHEDINJA:
+    case SPECIES_SUNFLORA:
+    case SPECIES_TROPIUS:
+    case SPECIES_UNOWN:
+    case SPECIES_VOLBEAT:
+    case SPECIES_BELLOSSOM:
+    case SPECIES_CACTURNE:
+    case SPECIES_CHIMECHO:
+    case SPECIES_CRAWDAUNT:
+    case SPECIES_DEWGONG:
+    case SPECIES_FLAREON:
+    case SPECIES_HITMONCHAN:
+    case SPECIES_HUNTAIL:
+    case SPECIES_KECLEON:
+    case SPECIES_MURKROW:
+    case SPECIES_OCTILLERY:
+    case SPECIES_PELIPPER:
+    case SPECIES_PIDGEOT:
+    case SPECIES_PLUSLE:
+    case SPECIES_RATICATE:
+    case SPECIES_RELICANTH:
+    case SPECIES_ROSELIA:
+    case SPECIES_SABLEYE:
+    case SPECIES_SUDOWOODO:
+    case SPECIES_TORKOAL:
+    case SPECIES_VENOMOTH:
+    case SPECIES_WAILORD:
+    case SPECIES_WHISCASH:
+    case SPECIES_DUNSPARCE:
+    case SPECIES_PILOSWINE:
+        return BATTLE_TOWER_TIER_NU;
+    default:
+        return BATTLE_TOWER_TIER_COUNT;
+    }
+}
+
+// Ubers allows every listed tier; lower formats ban higher tiers.
+static inline u8 IsBattleTowerSpeciesAllowed(enum Species species, u8 selectedTier)
+{
+    u8 speciesTier = GetBattleTowerSpeciesTier(species);
+    return selectedTier < BATTLE_TOWER_TIER_COUNT
+        && speciesTier < BATTLE_TOWER_TIER_COUNT
+        && speciesTier >= selectedTier;
+}
+
+#endif // GUARD_BATTLE_TOWER_TIERS_H

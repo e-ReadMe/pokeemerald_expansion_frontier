@@ -84,6 +84,8 @@ extern const struct BgTemplate gBattleBgTemplates[];
 extern const struct WindowTemplate *const gBattleWindowTemplates[];
 
 static void CB2_InitBattleInternal(void);
+static void ScaleBattleTowerPlayerPartyToLevel100(void);
+static void RestoreBattleTowerPlayerPartyLevels(void);
 static void CB2_PreInitMultiBattle(void);
 static void CB2_PreInitIngamePlayerPartnerBattle(void);
 static void CB2_HandleStartMultiPartnerBattle(void);
@@ -248,6 +250,11 @@ COMMON_DATA u8 gLeveledUpInBattle = 0;
 COMMON_DATA u8 gHealthboxSpriteIds[MAX_BATTLERS_COUNT] = {0};
 COMMON_DATA u8 gMultiUsePlayerCursor = 0;
 COMMON_DATA u8 gNumberOfMovesToChoose = 0;
+
+// Battle Tower battles use level 100 temporarily. Only EXP is saved here;
+// HP is converted proportionally when the original level is restored.
+static u32 sBattleTowerOriginalExp[PARTY_SIZE];
+static bool8 sBattleTowerPlayerPartyScaled = FALSE;
 
 static const struct ScanlineEffectParams sIntroScanlineParams16Bit =
 {
@@ -580,6 +587,7 @@ static void CB2_InitBattleInternal(void)
     FreeAllSpritePalettes();
     gReservedSpritePaletteCount = MAX_BATTLERS_COUNT;
     SetVBlankCallback(VBlankCB_Battle);
+    ScaleBattleTowerPlayerPartyToLevel100();
     SetUpBattleVarsAndBirchZigzagoon();
 
     if (HasAnyBattleFlags(BATTLE_TYPE_MULTI)
@@ -5408,8 +5416,77 @@ static void WaitForEvoSceneToFinish(void)
         gBattleMainFunc = TryEvolvePokemon;
 }
 
+static void ScaleBattleTowerPlayerPartyToLevel100(void)
+{
+    u32 i;
+
+    // Do not modify parties used by link battles or recorded battle playback.
+    if (!HasAnyBattleFlags(BATTLE_TYPE_BATTLE_TOWER)
+     || HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK))
+        return;
+
+    sBattleTowerPlayerPartyScaled = TRUE;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+        u32 level100Exp;
+
+        if (species == SPECIES_NONE || species == SPECIES_EGG)
+            continue;
+
+        sBattleTowerOriginalExp[i] = GetMonData(mon, MON_DATA_EXP);
+        level100Exp = gExperienceTables[gSpeciesInfo[species].growthRate][MAX_LEVEL];
+        SetMonData(mon, MON_DATA_EXP, &level100Exp);
+        CalculateMonStats(mon);
+    }
+}
+
+static void RestoreBattleTowerPlayerPartyLevels(void)
+{
+    u32 i;
+
+    if (!sBattleTowerPlayerPartyScaled)
+        return;
+
+    sBattleTowerPlayerPartyScaled = FALSE;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+        u16 currentHp, currentMaxHp, restoredMaxHp, restoredHp;
+
+        if (species == SPECIES_NONE || species == SPECIES_EGG)
+            continue;
+
+        // Preserve battle damage as a proportion of the level-100 HP total.
+        currentHp = GetMonData(mon, MON_DATA_HP);
+        currentMaxHp = GetMonData(mon, MON_DATA_MAX_HP);
+
+        SetMonData(mon, MON_DATA_EXP, &sBattleTowerOriginalExp[i]);
+        CalculateMonStats(mon);
+
+        restoredMaxHp = GetMonData(mon, MON_DATA_MAX_HP);
+        if (currentHp == 0 || currentMaxHp == 0)
+        {
+            restoredHp = 0;
+        }
+        else
+        {
+            restoredHp = (currentHp * restoredMaxHp + currentMaxHp / 2) / currentMaxHp;
+            if (restoredHp == 0)
+                restoredHp = 1;
+            if (restoredHp > restoredMaxHp)
+                restoredHp = restoredMaxHp;
+        }
+        SetMonData(mon, MON_DATA_HP, &restoredHp);
+    }
+}
+
 static void ReturnFromBattleToOverworld(void)
 {
+    RestoreBattleTowerPlayerPartyLevels();
+
     if (!HasAnyBattleFlags(BATTLE_TYPE_LINK))
     {
         CalculatePlayerPartyCount();
